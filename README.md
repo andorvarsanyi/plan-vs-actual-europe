@@ -4,11 +4,13 @@
 
 Andor Varsanyi · MSc Banking and Finance · ZHAW School of Management and Law
 
+🌐 [See all my projects on my portfolio website](https://andorvarsanyi.github.io)
+
 **📊 [Open the interactive Power BI dashboard](https://app.powerbi.com/view?r=eyJrIjoiZGE4NTgzYTItNGE2My00NGYzLWI0NzItYjdjMjk1NGJhOWQ3IiwidCI6ImEyYjcwMWExLWE0OTUtNDM4Zi04MGQ4LWE3ZDZiMWJhNWE3YiJ9)** · **📄 [Read the report as PDF](reports/dashboard/dashboard.pdf)** (all pages, no software needed)
 
 SQL (CTEs, window functions, `UNPIVOT`, `GROUPING SETS`) · star-schema modelling and data-quality testing · Power BI (DAX, Azure Maps, waterfall, SVG measures) · Python (pandas, statsmodels) · price-volume-mix analysis · forecast evaluation · stock simulation · pytest and GitHub Actions
 
-![Python](https://img.shields.io/badge/Python-statistics-blue) ![DuckDB](https://img.shields.io/badge/DuckDB-SQL-yellow) ![DAX](https://img.shields.io/badge/DAX-73%20measures-118DFF) ![Tests](https://img.shields.io/badge/tests-pytest-brightgreen) ![Data](https://img.shields.io/badge/data-synthetic-lightgrey) [![Power BI dashboard](https://img.shields.io/badge/Power%20BI-Interactive%20dashboard-F2C811?logo=powerbi&logoColor=black)](POWER_BI_LINK)
+![Python](https://img.shields.io/badge/Python-statistics-blue) ![DuckDB](https://img.shields.io/badge/DuckDB-SQL-yellow) ![DAX](https://img.shields.io/badge/DAX-73%20measures-118DFF) ![Tests](https://img.shields.io/badge/tests-pytest-brightgreen) ![Data](https://img.shields.io/badge/data-synthetic-lightgrey) [![Power BI dashboard](https://img.shields.io/badge/Power%20BI-Interactive%20dashboard-F2C811?logo=powerbi&logoColor=black)](https://app.powerbi.com/view?r=eyJrIjoiZGE4NTgzYTItNGE2My00NGYzLWI0NzItYjdjMjk1NGJhOWQ3IiwidCI6ImEyYjcwMWExLWE0OTUtNDM4Zi04MGQ4LWE3ZDZiMWJhNWE3YiJ9)
 
 ### Quick access
 
@@ -24,7 +26,9 @@ SQL (CTEs, window functions, `UNPIVOT`, `GROUPING SETS`) · star-schema modellin
 
 > **The data is synthetic.** The company, its products and its figures are invented, and some patterns were [built in on purpose](data/README.md). The findings show the method, not a real company.
 
-[![Dashboard: profit](reports/dashboard/1_profit.png)](reports/dashboard/dashboard.pdf)
+[![Dashboard: profit](reports/dashboard/1_profit.png)](https://app.powerbi.com/view?r=eyJrIjoiZGE4NTgzYTItNGE2My00NGYzLWI0NzItYjdjMjk1NGJhOWQ3IiwidCI6ImEyYjcwMWExLWE0OTUtNDM4Zi04MGQ4LWE3ZDZiMWJhNWE3YiJ9)
+
+<sub>Click the picture to open the live dashboard.</sub>
 
 ## The situation
 
@@ -215,7 +219,7 @@ IF (
 
 ## Open the dashboard
 
-* **Online:** the [interactive dashboard](POWER_BI_LINK).
+* **Online:** the [interactive dashboard](https://app.powerbi.com/view?r=eyJrIjoiZGE4NTgzYTItNGE2My00NGYzLWI0NzItYjdjMjk1NGJhOWQ3IiwidCI6ImEyYjcwMWExLWE0OTUtNDM4Zi04MGQ4LWE3ZDZiMWJhNWE3YiJ9).
 * **Quickest:** the [PDF](reports/dashboard/dashboard.pdf).
 * **In Power BI Desktop (free):** download [`PlanVsActualEurope.pbix`](powerbi/PlanVsActualEurope.pbix). The data is included.
 * **As source code:** open [`PlanVsActualEurope.pbip`](powerbi/PlanVsActualEurope.pbip). Under *Transform data → Edit parameters*, set `DataFolder` to the full path of `data\model` on your computer, then refresh.
