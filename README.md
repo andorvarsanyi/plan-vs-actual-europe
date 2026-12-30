@@ -4,7 +4,7 @@
 
 Andor Varsanyi · MSc Banking and Finance · ZHAW School of Management and Law
 
-**📊 [Open the interactive Power BI dashboard](https://app.powerbi.com/view?r=eyJrIjoiYmQ0NmFkN2YtMTRmYy00NDg1LTg0MGMtNzQxZjI4OWE4OTc5IiwidCI6ImEyYjcwMWExLWE0OTUtNDM4Zi04MGQ4LWE3ZDZiMWJhNWE3YiJ9)** · **📄 [Read the report as PDF](reports/dashboard/dashboard.pdf)** (all pages, no software needed)
+**📊 [Open the interactive Power BI dashboard](https://app.powerbi.com/view?r=eyJrIjoiZGE4NTgzYTItNGE2My00NGYzLWI0NzItYjdjMjk1NGJhOWQ3IiwidCI6ImEyYjcwMWExLWE0OTUtNDM4Zi04MGQ4LWE3ZDZiMWJhNWE3YiJ9)** · **📄 [Read the report as PDF](reports/dashboard/dashboard.pdf)** (all pages, no software needed)
 
 SQL (CTEs, window functions, `UNPIVOT`, `GROUPING SETS`) · star-schema modelling and data-quality testing · Power BI (DAX, Azure Maps, waterfall, SVG measures) · Python (pandas, statsmodels) · price-volume-mix analysis · forecast evaluation · stock simulation · pytest and GitHub Actions
 
@@ -12,7 +12,7 @@ SQL (CTEs, window functions, `UNPIVOT`, `GROUPING SETS`) · star-schema modellin
 
 ### Quick access
 
-- 📊 **Interactive dashboard:** [open it online](https://app.powerbi.com/view?r=eyJrIjoiYmQ0NmFkN2YtMTRmYy00NDg1LTg0MGMtNzQxZjI4OWE4OTc5IiwidCI6ImEyYjcwMWExLWE0OTUtNDM4Zi04MGQ4LWE3ZDZiMWJhNWE3YiJ9)
+- 📊 **Interactive dashboard:** [open it online](https://app.powerbi.com/view?r=eyJrIjoiZGE4NTgzYTItNGE2My00NGYzLWI0NzItYjdjMjk1NGJhOWQ3IiwidCI6ImEyYjcwMWExLWE0OTUtNDM4Zi04MGQ4LWE3ZDZiMWJhNWE3YiJ9)
 - 📄 **PDF report:** [`reports/dashboard/dashboard.pdf`](reports/dashboard/dashboard.pdf)
 - 💾 **Power BI file:** [`powerbi/PlanVsActualEurope.pbix`](powerbi/PlanVsActualEurope.pbix) (data included) · [project files](powerbi/) as readable text
 - 🗄 **SQL pipeline:** [`sql/`](sql/): staging → [star schema](sql/02_model.sql) → [data-quality checks](sql/03_data_quality.sql) → Power BI export
