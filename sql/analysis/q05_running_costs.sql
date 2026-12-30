@@ -5,4 +5,4 @@ SELECT CASE grouping(department) WHEN 1 THEN 'All departments' ELSE department E
        round(100 * (sum(amount) FILTER (scenario = 'Actual') / sum(amount) FILTER (scenario = 'Plan') - 1), 1) AS difference_pct
 FROM core.fact_cost WHERE year(month) = 2025
 GROUP BY GROUPING SETS ((department, cost_type), (department), (cost_type), ())
-ORDER BY grouping(department), grouping(cost_type), difference DESC;
+ORDER BY grouping(department), grouping(cost_type), difference DESC, 1, 2;
