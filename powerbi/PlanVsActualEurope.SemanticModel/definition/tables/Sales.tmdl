@@ -1,0 +1,80 @@
+table Sales
+	lineageTag: 0766df0f-8bdc-51b9-a400-226f659c71db
+
+	column Date
+		dataType: dateTime
+		isHidden
+		formatString: Short Date
+		lineageTag: c512736b-3f7e-5380-a56e-152bae31d2b5
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Country ID'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 00b57adc-c4de-5b63-860b-1d897d4ed2c3
+		summarizeBy: none
+		sourceColumn: Country ID
+
+		annotation SummarizationSetBy = User
+
+	column SKU
+		dataType: string
+		isHidden
+		lineageTag: cdb38fc1-a188-53fc-beb0-993063c976df
+		summarizeBy: none
+		sourceColumn: SKU
+
+		annotation SummarizationSetBy = User
+
+	column Scenario
+		dataType: string
+		lineageTag: 372c6cc9-ad04-5ead-8694-16c6ce814bdc
+		summarizeBy: none
+		sourceColumn: Scenario
+
+		annotation SummarizationSetBy = User
+
+	column Units
+		dataType: int64
+		formatString: 0
+		lineageTag: c27cc9f9-3525-5d30-bf5d-3d6e3b8434d6
+		summarizeBy: none
+		sourceColumn: Units
+
+		annotation SummarizationSetBy = User
+
+	column Revenue
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 9e41294b-5786-50de-a236-7ea32a8c7a88
+		summarizeBy: none
+		sourceColumn: Revenue
+
+		annotation SummarizationSetBy = User
+
+	column 'Cost of Goods'
+		dataType: double
+		formatString: #,0.00
+		lineageTag: d8b0d1ec-f3b9-5aef-8dc3-41f60d83f8fa
+		summarizeBy: none
+		sourceColumn: Cost of Goods
+
+		annotation SummarizationSetBy = User
+
+	partition Sales = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "\sales.parquet")),
+				    Typed = Table.TransformColumnTypes(Source, {{"Date", type date}, {"Country ID", Int64.Type}, {"SKU", type text}, {"Scenario", type text}, {"Units", Int64.Type}, {"Revenue", type number}, {"Cost of Goods", type number}})
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

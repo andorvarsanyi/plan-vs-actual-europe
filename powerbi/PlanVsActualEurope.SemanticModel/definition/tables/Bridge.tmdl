@@ -1,0 +1,90 @@
+table Bridge
+	lineageTag: 373e565d-c5a8-55b0-9e4b-8eba92febd82
+
+	column Date
+		dataType: dateTime
+		isHidden
+		formatString: Short Date
+		lineageTag: 0d9fe0da-af1f-5191-b2d3-6884367b1eec
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Country ID'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 6fbdc116-d177-5995-a9bf-ebe7cab72b63
+		summarizeBy: none
+		sourceColumn: Country ID
+
+		annotation SummarizationSetBy = User
+
+	column SKU
+		dataType: string
+		isHidden
+		lineageTag: 86fa76b9-e709-55bb-ae91-7d814aed2299
+		summarizeBy: none
+		sourceColumn: SKU
+
+		annotation SummarizationSetBy = User
+
+	column Volume
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 1544cd51-6cb6-5f25-b6a2-6b80c7eb63f7
+		summarizeBy: none
+		sourceColumn: Volume
+
+		annotation SummarizationSetBy = User
+
+	column Mix
+		dataType: double
+		formatString: #,0.00
+		lineageTag: f06fea17-985a-5543-8d2e-cdaa201701a3
+		summarizeBy: none
+		sourceColumn: Mix
+
+		annotation SummarizationSetBy = User
+
+	column Price
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 89719a09-8699-5f3f-be21-35b4feb0ed88
+		summarizeBy: none
+		sourceColumn: Price
+
+		annotation SummarizationSetBy = User
+
+	column 'Currency Effect'
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 67cbb091-8f77-5c24-aaf3-41edc09f2575
+		summarizeBy: none
+		sourceColumn: Currency Effect
+
+		annotation SummarizationSetBy = User
+
+	column 'Unit Cost'
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 90b3966d-4009-56a1-bee2-bb212616fdd1
+		summarizeBy: none
+		sourceColumn: Unit Cost
+
+		annotation SummarizationSetBy = User
+
+	partition Bridge = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "\bridge.parquet")),
+				    Typed = Table.TransformColumnTypes(Source, {{"Date", type date}, {"Country ID", Int64.Type}, {"SKU", type text}, {"Volume", type number}, {"Mix", type number}, {"Price", type number}, {"Currency Effect", type number}, {"Unit Cost", type number}})
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,29 @@
+table Slice
+	lineageTag: e09fb9b3-b8b1-5b6e-92cb-7b18abd015e6
+
+	column Split
+		dataType: string
+		lineageTag: 6c294cc5-5a9f-523b-8e08-d7e77bd96c9a
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Split]
+
+		annotation SummarizationSetBy = User
+
+	column Item
+		dataType: string
+		lineageTag: eac5f1e1-0531-57ce-b64a-f5a52385bb8b
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Item]
+
+		annotation SummarizationSetBy = User
+
+	partition Slice = calculated
+		mode: import
+		source =
+				UNION (
+				    SELECTCOLUMNS ( VALUES ( Country[Country] ), "Split", "Country", "Item", Country[Country] ),
+				    SELECTCOLUMNS ( VALUES ( Family[Family] ), "Split", "Product family", "Item", Family[Family] )
+				)
+

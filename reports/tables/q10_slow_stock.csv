@@ -1,0 +1,16 @@
+product,family,abc,xyz,stock_k,sold_per_month_k,months_in_stock,above_three_months_k
+Tape Measure,Hand Tools,B,X,666.0,71.0,9.4,454.0
+Workshop Vacuum,Cleaning,C,Y,544.0,72.0,7.6,329.0
+Work Gloves,Accessories,C,Y,536.0,72.0,7.4,319.0
+Extension Cable,Accessories,C,Z,436.0,54.0,8.0,272.0
+Cutting Disc,Accessories,B,X,451.0,73.0,6.2,232.0
+Clamp Set,Hand Tools,C,Y,301.0,37.0,8.3,192.0
+Safety Glasses,Accessories,C,X,389.0,70.0,5.6,180.0
+Screw Box,Accessories,C,Y,324.0,52.0,6.2,167.0
+Socket Set,Hand Tools,C,Y,278.0,43.0,6.5,150.0
+Staple Gun,Hand Tools,C,Y,238.0,30.0,7.9,147.0
+Carry Case,Accessories,C,X,260.0,39.0,6.8,145.0
+Tool Box,Hand Tools,C,Y,268.0,46.0,5.8,130.0
+Hand Saw,Hand Tools,C,Z,295.0,55.0,5.3,129.0
+Utility Knife,Hand Tools,C,X,259.0,44.0,5.9,127.0
+Mitre Saw,Power Tools,B,Y,317.0,69.0,4.6,110.0

@@ -1,0 +1,37 @@
+table Step
+	lineageTag: f99b3fa7-e1b4-5ff8-923b-a62fcf8a4233
+
+	column Step
+		dataType: string
+		lineageTag: d9402a26-6a3e-5259-b113-767b7906a20e
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Step]
+		sortByColumn: Order
+
+		annotation SummarizationSetBy = User
+
+	column Order
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 05b71eeb-7559-5c2a-95c0-823d385a1cf3
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Order]
+
+		annotation SummarizationSetBy = User
+
+	partition Step = calculated
+		mode: import
+		source =
+				DATATABLE ( "Step", STRING, "Order", INTEGER, {
+				    { "Plan", 0 },
+				    { "Volume", 1 },
+				    { "Mix", 2 },
+				    { "Prices", 3 },
+				    { "Currencies", 4 },
+				    { "Unit costs", 5 },
+				    { "Running costs", 6 }
+				} )
+

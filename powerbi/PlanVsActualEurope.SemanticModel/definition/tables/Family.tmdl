@@ -1,0 +1,17 @@
+table Family
+	lineageTag: bec8a94f-5d62-5f09-a0d5-431da9c28ccb
+
+	column Family
+		dataType: string
+		lineageTag: 456c3d9e-f444-5de1-9bd0-16adc3d8b9b1
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Family]
+
+		annotation SummarizationSetBy = User
+
+	partition Family = calculated
+		mode: import
+		source =
+				DISTINCT ( SELECTCOLUMNS ( 'Product', "Family", 'Product'[Family] ) )
+

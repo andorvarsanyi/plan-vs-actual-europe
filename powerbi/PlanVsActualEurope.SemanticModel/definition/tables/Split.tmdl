@@ -1,0 +1,32 @@
+table Split
+	lineageTag: 2856d9eb-3322-52f6-ba62-75543529c482
+
+	column Split
+		dataType: string
+		lineageTag: 06a6f749-6589-55a2-b6ab-0ce61b038279
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Split]
+		sortByColumn: Order
+
+		annotation SummarizationSetBy = User
+
+	column Order
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 41e694a3-f46e-50ed-a7b8-5f5aef951c98
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Order]
+
+		annotation SummarizationSetBy = User
+
+	partition Split = calculated
+		mode: import
+		source =
+				DATATABLE ( "Split", STRING, "Order", INTEGER, {
+				    { "Country", 0 },
+				    { "Product family", 1 }
+				} )
+

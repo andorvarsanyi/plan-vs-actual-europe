@@ -1,0 +1,35 @@
+table Metric
+	lineageTag: 3c6cd830-d50e-5716-98a8-b0e4367ba0c2
+
+	column Metric
+		dataType: string
+		lineageTag: 3e49cb1e-556f-5db5-bfb0-dda8aefd1094
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Metric]
+		sortByColumn: Order
+
+		annotation SummarizationSetBy = User
+
+	column Order
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 07916447-0ada-56b2-b523-42225386928c
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Order]
+
+		annotation SummarizationSetBy = User
+
+	partition Metric = calculated
+		mode: import
+		source =
+				DATATABLE ( "Metric", STRING, "Order", INTEGER, {
+				    { "Revenue", 0 },
+				    { "Gross profit", 1 },
+				    { "Gross margin", 2 },
+				    { "Running costs", 3 },
+				    { "Operating profit", 4 }
+				} )
+

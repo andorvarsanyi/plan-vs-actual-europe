@@ -1,0 +1,59 @@
+relationship c38a52a6-da96-509b-82a5-7c33a66582ae
+	fromColumn: Sales.Date
+	toColumn: Date.Date
+
+relationship aa54d9a9-e371-56b0-bef1-c5a297cc934c
+	fromColumn: Costs.Date
+	toColumn: Date.Date
+
+relationship 22b00556-03df-5176-8ebd-da4c9b2fb3d8
+	fromColumn: Bridge.Date
+	toColumn: Date.Date
+
+relationship 5620d5b7-5e05-5d91-a790-3fa05e7880ca
+	fromColumn: Forecast.Date
+	toColumn: Date.Date
+
+relationship a71b4fd0-93fa-5342-99da-ffb0b0e115fc
+	fromColumn: Stock.Date
+	toColumn: Date.Date
+
+relationship d7e59af9-f6ae-582d-9db8-01ecb1816b8d
+	fromColumn: Sales.'Country ID'
+	toColumn: Country.'Country ID'
+
+relationship ae28a5ed-4ebd-5e05-b19e-a0d9d1f9956b
+	fromColumn: Bridge.'Country ID'
+	toColumn: Country.'Country ID'
+
+relationship d457af10-d2ec-526a-90ce-664930f5fb14
+	fromColumn: Forecast.'Country ID'
+	toColumn: Country.'Country ID'
+
+relationship 73575853-d51e-5a91-9fdf-3402180d9ba0
+	fromColumn: Sales.SKU
+	toColumn: Product.SKU
+
+relationship 2b2acae2-e583-5ccb-9db2-5bd02081e73a
+	fromColumn: Bridge.SKU
+	toColumn: Product.SKU
+
+relationship be8ac5ec-de25-5413-8d7f-6fd8cb4dbcbe
+	fromColumn: Stock.SKU
+	toColumn: Product.SKU
+
+relationship 07b0173a-e416-5633-8690-22cb20f20dde
+	fromColumn: Costs.Department
+	toColumn: Department.Department
+
+relationship 54791199-c22d-5832-a971-754d4d47668f
+	fromColumn: Product.Family
+	toColumn: Family.Family
+
+relationship cff1d44a-8c2f-51e9-a3c8-d7739d105c6f
+	fromColumn: Forecast.Family
+	toColumn: Family.Family
+
+relationship b0b3c168-1ec5-5f41-8c34-ba643824f71d
+	fromColumn: Slice.Split
+	toColumn: Split.Split

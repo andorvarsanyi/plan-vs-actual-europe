@@ -1,0 +1,4 @@
+abc,products,stock_m,stock_share_pct,sales_share_pct,months_in_stock,delivered_from_stock_pct
+A,21,7.2,43.0,70.0,1.2,97.9
+B,19,4.5,27.0,20.0,2.6,100.0
+C,20,5.0,30.0,10.0,5.7,100.0

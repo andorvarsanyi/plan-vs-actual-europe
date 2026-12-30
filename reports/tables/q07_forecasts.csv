@@ -1,0 +1,12 @@
+country,error_pct,bias_pct,too_high_pct,error_1_month_pct,error_3_months_pct
+All countries,9.7,1.1,55.0,8.1,11.8
+Italy,16.2,15.9,94.0,13.0,18.8
+Spain,14.2,13.6,92.0,11.6,16.6
+Sweden,8.0,5.8,75.0,8.1,7.3
+United Kingdom,8.2,5.7,69.0,6.5,11.3
+France,6.3,1.7,51.0,5.3,7.6
+Austria,6.3,0.8,53.0,5.5,7.6
+Netherlands,6.3,0.5,49.0,5.2,8.9
+Switzerland,7.0,-2.6,41.0,5.4,8.3
+Germany,9.2,-8.1,13.0,7.8,11.4
+Poland,12.2,-11.7,9.0,10.1,15.6

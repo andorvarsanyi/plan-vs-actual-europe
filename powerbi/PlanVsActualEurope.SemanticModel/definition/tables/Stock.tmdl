@@ -1,0 +1,71 @@
+table Stock
+	lineageTag: ce929f9a-b2d7-55d7-851c-c27fa101758c
+
+	column Date
+		dataType: dateTime
+		isHidden
+		formatString: Short Date
+		lineageTag: 33703f6c-4430-55fc-bd56-47aedbfb55ff
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column SKU
+		dataType: string
+		isHidden
+		lineageTag: 3cd58222-8c2d-5284-813b-6d7b36413a16
+		summarizeBy: none
+		sourceColumn: SKU
+
+		annotation SummarizationSetBy = User
+
+	column 'Stock Value'
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 5762a8b3-3a43-5418-9b08-7d39949ce28a
+		summarizeBy: none
+		sourceColumn: Stock Value
+
+		annotation SummarizationSetBy = User
+
+	column 'Delivered Value'
+		dataType: double
+		formatString: #,0.00
+		lineageTag: c6ba6532-f777-5a08-8667-4b6971376199
+		summarizeBy: none
+		sourceColumn: Delivered Value
+
+		annotation SummarizationSetBy = User
+
+	column 'Units Ordered'
+		dataType: int64
+		formatString: 0
+		lineageTag: a879f372-86cd-5ab7-b5f0-dab29790427d
+		summarizeBy: none
+		sourceColumn: Units Ordered
+
+		annotation SummarizationSetBy = User
+
+	column 'Units Delivered'
+		dataType: int64
+		formatString: 0
+		lineageTag: 05b14781-a74e-554d-8751-dade2d3c48db
+		summarizeBy: none
+		sourceColumn: Units Delivered
+
+		annotation SummarizationSetBy = User
+
+	partition Stock = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "\stock.parquet")),
+				    Typed = Table.TransformColumnTypes(Source, {{"Date", type date}, {"SKU", type text}, {"Stock Value", type number}, {"Delivered Value", type number}, {"Units Ordered", Int64.Type}, {"Units Delivered", Int64.Type}})
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,30 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	discourageImplicitMeasures
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["DataFolder", "Date", "Country", "Product", "Department", "Sales", "Costs", "Bridge", "Forecast", "Stock"]
+
+ref table 'Key Measures'
+ref table Date
+ref table Country
+ref table Product
+ref table Department
+ref table Sales
+ref table Costs
+ref table Bridge
+ref table Forecast
+ref table Stock
+ref table Family
+ref table Step
+ref table Metric
+ref table Limit
+ref table Split
+ref table Slice
+

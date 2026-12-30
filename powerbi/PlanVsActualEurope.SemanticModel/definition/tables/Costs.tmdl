@@ -1,0 +1,76 @@
+table Costs
+	lineageTag: 712971b3-c0c7-5ba0-a804-be28a21be969
+
+	column Date
+		dataType: dateTime
+		isHidden
+		formatString: Short Date
+		lineageTag: 404eabb4-968d-58c3-a872-7ac2f36a4746
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Department
+		dataType: string
+		isHidden
+		lineageTag: 4dc668dd-9d71-5dee-b635-eae4daac672a
+		summarizeBy: none
+		sourceColumn: Department
+
+		annotation SummarizationSetBy = User
+
+	column Site
+		dataType: string
+		lineageTag: 868008b2-6b6a-5885-a5e5-ddaf8f895f49
+		summarizeBy: none
+		sourceColumn: Site
+
+		annotation SummarizationSetBy = User
+
+	column 'Cost Type'
+		dataType: string
+		lineageTag: 33e8233d-1957-5441-bb03-43bd92a45851
+		summarizeBy: none
+		sourceColumn: Cost Type
+
+		annotation SummarizationSetBy = User
+
+	column Kind
+		dataType: string
+		lineageTag: 1bf810d4-318d-5341-8b93-95f17030e5a6
+		summarizeBy: none
+		sourceColumn: Kind
+
+		annotation SummarizationSetBy = User
+
+	column Scenario
+		dataType: string
+		lineageTag: c3c6ce78-0fb9-53c8-8257-f00de2cb3201
+		summarizeBy: none
+		sourceColumn: Scenario
+
+		annotation SummarizationSetBy = User
+
+	column Amount
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 6eaad8bc-887e-5c03-98bb-3dc398927645
+		summarizeBy: none
+		sourceColumn: Amount
+
+		annotation SummarizationSetBy = User
+
+	partition Costs = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "\costs.parquet")),
+				    Typed = Table.TransformColumnTypes(Source, {{"Date", type date}, {"Department", type text}, {"Site", type text}, {"Cost Type", type text}, {"Kind", type text}, {"Scenario", type text}, {"Amount", type number}})
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

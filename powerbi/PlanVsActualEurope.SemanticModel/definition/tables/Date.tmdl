@@ -1,0 +1,61 @@
+table Date
+	lineageTag: 89c503dd-b3fa-5759-b794-66fd251c6ca7
+
+	column Date
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 9a44631c-ea31-55da-b865-b769d6798941
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: 9c2e536e-f8f0-561b-9b7a-3c36fc4c056e
+		summarizeBy: none
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = User
+
+	column Quarter
+		dataType: string
+		lineageTag: 5ff4cadc-09d0-5fcb-bc0b-8668f91d44cd
+		summarizeBy: none
+		sourceColumn: Quarter
+
+		annotation SummarizationSetBy = User
+
+	column 'Month No'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: e047a7c9-93a4-57ab-a421-9faee71246d2
+		summarizeBy: none
+		sourceColumn: Month No
+
+		annotation SummarizationSetBy = User
+
+	column Month
+		dataType: string
+		lineageTag: e31084e1-0052-5c95-b34d-de95c2728c8a
+		summarizeBy: none
+		sourceColumn: Month
+		sortByColumn: 'Month No'
+
+		annotation SummarizationSetBy = User
+
+	partition Date = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "\date.parquet")),
+				    Typed = Table.TransformColumnTypes(Source, {{"Date", type date}, {"Year", Int64.Type}, {"Quarter", type text}, {"Month No", Int64.Type}, {"Month", type text}})
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

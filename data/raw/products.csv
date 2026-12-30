@@ -1,0 +1,61 @@
+sku,product,family,plant,lead_time_months
+P001,Cordless Drill,Power Tools,Germany,2
+P002,Impact Driver,Power Tools,Germany,3
+P003,Angle Grinder,Power Tools,Germany,3
+P004,Circular Saw,Power Tools,Germany,2
+P005,Jigsaw,Power Tools,Germany,1
+P006,Rotary Hammer,Power Tools,Germany,2
+P007,Belt Sander,Power Tools,Germany,3
+P008,Planer,Power Tools,Germany,2
+P009,Multi Tool,Power Tools,Germany,1
+P010,Heat Gun,Power Tools,Germany,1
+P011,Router,Power Tools,Germany,1
+P012,Mitre Saw,Power Tools,Germany,1
+P013,Nail Gun,Power Tools,Germany,3
+P014,Drill Press,Power Tools,Germany,1
+P015,Lawn Mower,Garden,Germany,3
+P016,Hedge Trimmer,Garden,Germany,1
+P017,Leaf Blower,Garden,Germany,2
+P018,Chainsaw,Garden,Germany,1
+P019,Grass Trimmer,Garden,Germany,1
+P020,Pressure Sprayer,Garden,Germany,1
+P021,Garden Shredder,Garden,Germany,2
+P022,Robot Mower,Garden,Germany,1
+P023,Scarifier,Garden,Germany,1
+P024,Pole Saw,Garden,Germany,1
+P025,Water Pump,Garden,Germany,2
+P026,Log Splitter,Garden,Germany,1
+P027,Hammer,Hand Tools,Poland,3
+P028,Screwdriver Set,Hand Tools,Poland,2
+P029,Wrench Set,Hand Tools,Poland,1
+P030,Pliers Set,Hand Tools,Poland,1
+P031,Tape Measure,Hand Tools,Poland,2
+P032,Spirit Level,Hand Tools,Poland,2
+P033,Hand Saw,Hand Tools,Poland,2
+P034,Utility Knife,Hand Tools,Poland,2
+P035,Socket Set,Hand Tools,Poland,1
+P036,Clamp Set,Hand Tools,Poland,3
+P037,Chisel Set,Hand Tools,Poland,2
+P038,Tool Box,Hand Tools,Poland,2
+P039,Staple Gun,Hand Tools,Poland,1
+P040,Drill Bit Set,Accessories,Poland,1
+P041,Saw Blade,Accessories,Poland,2
+P042,Sanding Paper,Accessories,Poland,2
+P043,Battery Pack,Accessories,Poland,2
+P044,Charger,Accessories,Poland,1
+P045,Cutting Disc,Accessories,Poland,3
+P046,Work Gloves,Accessories,Poland,3
+P047,Safety Glasses,Accessories,Poland,2
+P048,Screw Box,Accessories,Poland,2
+P049,Extension Cable,Accessories,Poland,1
+P050,Blade Oil,Accessories,Poland,1
+P051,Carry Case,Accessories,Poland,1
+P052,Pressure Washer,Cleaning,Czechia,1
+P053,Wet Dry Vacuum,Cleaning,Czechia,2
+P054,Steam Cleaner,Cleaning,Czechia,2
+P055,Floor Sweeper,Cleaning,Czechia,2
+P056,Window Vacuum,Cleaning,Czechia,1
+P057,Surface Cleaner,Cleaning,Czechia,1
+P058,Foam Nozzle,Cleaning,Czechia,2
+P059,Hose Reel,Cleaning,Czechia,2
+P060,Workshop Vacuum,Cleaning,Czechia,1

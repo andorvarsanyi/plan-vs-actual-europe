@@ -1,0 +1,36 @@
+department,cost_type,plan,actual,difference,difference_pct
+Logistics,Freight,6700.0,7809.0,1109.0,16.6
+Production,Energy,2570.0,2862.0,292.0,11.4
+IT,External services,900.0,999.0,99.0,11.0
+IT,Software,1500.0,1557.0,57.0,3.8
+Production,Maintenance,1700.0,1748.0,48.0,2.8
+Marketing,Advertising,3600.0,3621.0,21.0,0.6
+Marketing,External services,640.0,656.0,16.0,2.4
+Finance and HR,External services,620.0,625.0,5.0,0.8
+Sales,External services,460.0,465.0,5.0,1.2
+Finance and HR,Travel,140.0,130.0,-10.0,-7.1
+Logistics,Personnel,1300.0,1289.0,-11.0,-0.9
+Research,External services,700.0,686.0,-14.0,-2.0
+Sales,Travel,720.0,700.0,-20.0,-2.8
+Finance and HR,Personnel,2300.0,2259.0,-41.0,-1.8
+Production,Personnel,8800.0,8744.0,-56.0,-0.6
+Marketing,Personnel,1500.0,1435.0,-65.0,-4.3
+Research,Personnel,2400.0,2316.0,-84.0,-3.5
+IT,Personnel,1900.0,1768.0,-132.0,-6.9
+Sales,Personnel,6800.0,6435.0,-365.0,-5.4
+Logistics,All types,8000.0,9098.0,1098.0,13.7
+Production,All types,13070.0,13353.0,283.0,2.2
+IT,All types,4300.0,4324.0,24.0,0.6
+Marketing,All types,5740.0,5712.0,-28.0,-0.5
+Finance and HR,All types,3060.0,3014.0,-46.0,-1.5
+Research,All types,3100.0,3002.0,-98.0,-3.2
+Sales,All types,7980.0,7601.0,-379.0,-4.8
+All departments,Freight,6700.0,7809.0,1109.0,16.6
+All departments,Energy,2570.0,2862.0,292.0,11.4
+All departments,External services,3320.0,3431.0,111.0,3.3
+All departments,Software,1500.0,1557.0,57.0,3.8
+All departments,Maintenance,1700.0,1748.0,48.0,2.8
+All departments,Advertising,3600.0,3621.0,21.0,0.6
+All departments,Travel,860.0,830.0,-30.0,-3.5
+All departments,Personnel,25000.0,24246.0,-754.0,-3.0
+All departments,All types,45250.0,46104.0,854.0,1.9

@@ -1,0 +1,71 @@
+table Product
+	lineageTag: dd4995db-5481-50bd-b490-4ff1b41a0cfd
+
+	column SKU
+		dataType: string
+		lineageTag: 0f8e68d2-090d-5f63-be11-dbecb2d8aa79
+		summarizeBy: none
+		sourceColumn: SKU
+
+		annotation SummarizationSetBy = User
+
+	column Product
+		dataType: string
+		lineageTag: c77e8062-3a09-54de-9363-34f66baf0f78
+		summarizeBy: none
+		sourceColumn: Product
+
+		annotation SummarizationSetBy = User
+
+	column Family
+		dataType: string
+		lineageTag: 53ee03d5-ea4d-5b9f-98a5-ab5a54f22169
+		summarizeBy: none
+		sourceColumn: Family
+
+		annotation SummarizationSetBy = User
+
+	column Plant
+		dataType: string
+		lineageTag: d6ca0d60-8dde-5655-a190-0933e865bbd5
+		summarizeBy: none
+		sourceColumn: Plant
+
+		annotation SummarizationSetBy = User
+
+	column ABC
+		dataType: string
+		lineageTag: f0d51e3a-73b5-5653-9364-38a32ac04ebd
+		summarizeBy: none
+		sourceColumn: ABC
+
+		annotation SummarizationSetBy = User
+
+	column XYZ
+		dataType: string
+		lineageTag: 0c182a38-4d97-57d7-9ef5-a569467228a8
+		summarizeBy: none
+		sourceColumn: XYZ
+
+		annotation SummarizationSetBy = User
+
+	column 'Lead Time'
+		dataType: int64
+		formatString: 0
+		lineageTag: 5e8f3f15-3dd2-5fd8-a93f-7f7a63644ce3
+		summarizeBy: none
+		sourceColumn: Lead Time
+
+		annotation SummarizationSetBy = User
+
+	partition Product = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "\product.parquet")),
+				    Typed = Table.TransformColumnTypes(Source, {{"SKU", type text}, {"Product", type text}, {"Family", type text}, {"Plant", type text}, {"ABC", type text}, {"XYZ", type text}, {"Lead Time", Int64.Type}})
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

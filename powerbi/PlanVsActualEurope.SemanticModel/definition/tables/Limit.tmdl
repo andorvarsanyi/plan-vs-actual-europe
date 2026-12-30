@@ -1,0 +1,33 @@
+table Limit
+	lineageTag: 4998bf9f-d147-5a46-8c42-48e4823db437
+
+	column Limit
+		dataType: string
+		lineageTag: a214bff8-ba56-55ee-be7f-d4e1c83b0cab
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Limit]
+		sortByColumn: Order
+
+		annotation SummarizationSetBy = User
+
+	column Order
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: cd018488-c739-5e01-8bfb-0753154a0b48
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Order]
+
+		annotation SummarizationSetBy = User
+
+	partition Limit = calculated
+		mode: import
+		source =
+				DATATABLE ( "Limit", STRING, "Order", INTEGER, {
+				    { "2 months", 0 },
+				    { "3 months", 1 },
+				    { "4 months", 2 }
+				} )
+

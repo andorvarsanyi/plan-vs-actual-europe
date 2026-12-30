@@ -1,0 +1,1322 @@
+month,department,site,cost_type,scenario,amount
+01/2024,Production,Plant Germany,Personnel,Plan,418167
+01/2024,Production,Plant Germany,Personnel,Actual,413909
+02/2024,Production,Plant Germany,Personnel,Plan,418167
+02/2024,Production,Plant Germany,Personnel,Actual,407297
+03/2024,Production,Plant Germany,Personnel,Plan,418167
+03/2024,Production,Plant Germany,Personnel,Actual,430647
+04/2024,Production,Plant Germany,Personnel,Plan,418167
+04/2024,Production,Plant Germany,Personnel,Actual,403599
+05/2024,Production,Plant Germany,Personnel,Plan,418167
+05/2024,Production,Plant Germany,Personnel,Actual,415054
+06/2024,Production,Plant Germany,Personnel,Plan,418167
+06/2024,Production,Plant Germany,Personnel,Actual,433965
+07/2024,Production,Plant Germany,Personnel,Plan,418167
+07/2024,Production,Plant Germany,Personnel,Actual,404591
+08/2024,Production,Plant Germany,Personnel,Plan,418167
+08/2024,Production,Plant Germany,Personnel,Actual,416783
+09/2024,Production,Plant Germany,Personnel,Plan,418167
+09/2024,Production,Plant Germany,Personnel,Actual,432357
+10/2024,Production,Plant Germany,Personnel,Plan,418167
+10/2024,Production,Plant Germany,Personnel,Actual,408255
+11/2024,Production,Plant Germany,Personnel,Plan,418167
+11/2024,Production,Plant Germany,Personnel,Actual,415295
+12/2024,Production,Plant Germany,Personnel,Plan,418167
+12/2024,Production,Plant Germany,Personnel,Actual,390302
+01/2025,Production,Plant Germany,Personnel,Plan,433333
+01/2025,Production,Plant Germany,Personnel,Actual,414920
+02/2025,Production,Plant Germany,Personnel,Plan,433333
+02/2025,Production,Plant Germany,Personnel,Actual,432502
+03/2025,Production,Plant Germany,Personnel,Plan,433333
+03/2025,Production,Plant Germany,Personnel,Actual,407580
+04/2025,Production,Plant Germany,Personnel,Plan,433333
+04/2025,Production,Plant Germany,Personnel,Actual,418083
+05/2025,Production,Plant Germany,Personnel,Plan,433333
+05/2025,Production,Plant Germany,Personnel,Actual,412009
+06/2025,Production,Plant Germany,Personnel,Plan,433333
+06/2025,Production,Plant Germany,Personnel,Actual,410074
+07/2025,Production,Plant Germany,Personnel,Plan,433333
+07/2025,Production,Plant Germany,Personnel,Actual,435382
+08/2025,Production,Plant Germany,Personnel,Plan,433333
+08/2025,Production,Plant Germany,Personnel,Actual,426623
+09/2025,Production,Plant Germany,Personnel,Plan,433333
+09/2025,Production,Plant Germany,Personnel,Actual,439329
+10/2025,Production,Plant Germany,Personnel,Plan,433333
+10/2025,Production,Plant Germany,Personnel,Actual,430844
+11/2025,Production,Plant Germany,Personnel,Plan,433333
+11/2025,Production,Plant Germany,Personnel,Actual,426226
+12/2025,Production,Plant Germany,Personnel,Plan,433333
+12/2025,Production,Plant Germany,Personnel,Actual,436398
+01/2024,Production,Plant Germany,Energy,Plan,125933
+01/2024,Production,Plant Germany,Energy,Actual,133531
+02/2024,Production,Plant Germany,Energy,Plan,116604
+02/2024,Production,Plant Germany,Energy,Actual,123020
+03/2024,Production,Plant Germany,Energy,Plan,122434
+03/2024,Production,Plant Germany,Energy,Actual,126626
+04/2024,Production,Plant Germany,Energy,Plan,122434
+04/2024,Production,Plant Germany,Energy,Actual,126089
+05/2024,Production,Plant Germany,Energy,Plan,116604
+05/2024,Production,Plant Germany,Energy,Actual,112263
+06/2024,Production,Plant Germany,Energy,Plan,113106
+06/2024,Production,Plant Germany,Energy,Actual,115565
+07/2024,Production,Plant Germany,Energy,Plan,108442
+07/2024,Production,Plant Germany,Energy,Plan,108442
+07/2024,Production,Plant Germany,Energy,Actual,108105
+08/2024,Production,Plant Germany,Energy,Plan,99114
+08/2024,Production,Plant Germany,Energy,Actual,108165
+09/2024,Production,Plant Germany,Energy,Plan,113106
+09/2024,Production,Plant Germany,Energy,Actual,121192
+10/2024,Production,Plant Germany,Energy,Plan,118936
+10/2024,Production,Plant Germany,Energy,Actual,122392
+11/2024,Production,Plant Germany,Energy,Plan,122434
+11/2024,Production,Plant Germany,Energy,Actual,125686
+12/2024,Production,Plant Germany,Energy,Plan,120102
+12/2024,Production,Plant Germany,Energy,Actual,120474
+01/2025,Production,Plant Germany,Energy,Plan,130500
+01/2025,Production,Plant Germany,Energy,Actual,145926
+02/2025,Production,Plant Germany,Energy,Plan,120833
+02/2025,Production,Plant Germany,Energy,Actual,135142
+02/2025,Production,Plant Germany,Energy,Actual,135142
+03/2025,Production,Plant Germany,Energy,Plan,126875
+03/2025,Production,Plant Germany,Energy,Actual,149045
+04/2025,Production,Plant Germany,Energy,Plan,126875
+04/2025,Production,Plant Germany,Energy,Actual,147304
+05/2025,Production,Plant Germany,Energy,Plan,120833
+05/2025,Production,Plant Germany,Energy,Actual,140533
+06/2025,Production,Plant Germany,Energy,Plan,117208
+06/2025,Production,Plant Germany,Energy,Actual,128527
+07/2025,Production,Plant Germany,Energy,Plan,112375
+07/2025,Production,Plant Germany,Energy,Actual,125772
+08/2025,Production,Plant Germany,Energy,Plan,102708
+08/2025,Production,Plant Germany,Energy,Actual,114461
+09/2025,Production,Plant Germany,Energy,Plan,117208
+09/2025,Production,Plant Germany,Energy,Actual,131158
+10/2025,Production,Plant Germany,Energy,Plan,123250
+10/2025,Production,Plant Germany,Energy,Actual,137740
+11/2025,Production,Plant Germany,Energy,Plan,126875
+11/2025,Production,Plant Germany,Energy,Actual,141282
+12/2025,Production,Plant Germany,Energy,Plan,124458
+12/2025,Production,Plant Germany,Energy,Actual,138727
+01/2024,Production,Plant Germany,Maintenance,Plan,78808
+01/2024,Production,Plant Germany,Maintenance,Actual,79587
+02/2024,Production,Plant Germany,Maintenance,Plan,78808
+02/2024,Production,Plant Germany,Maintenance,Actual,81117
+03/2024,Production,Plant Germany,Maintenance,Plan,78808
+03/2024,Production,Plant Germany,Maintenance,Actual,80190
+04/2024,Production,Plant Germany,Maintenance,Plan,78808
+04/2024,Production,Plant Germany,Maintenance,Actual,80602
+05/2024,Production,Plant Germany,Maintenance,Plan,78808
+05/2024,Production,Plant Germany,Maintenance,Actual,76848
+06/2024,Production,Plant Germany,Maintenance,Plan,78808
+06/2024,Production,Plant Germany,Maintenance,Actual,78073
+07/2024,Production,Plant Germany,Maintenance,Plan,78808
+07/2024,Production,Plant Germany,Maintenance,Actual,80617
+08/2024,Production,Plant Germany,Maintenance,Plan,78808
+08/2024,Production,Plant Germany,Maintenance,Actual,78506
+09/2024,Production,Plant Germany,Maintenance,Plan,78808
+09/2024,Production,Plant Germany,Maintenance,Actual,82358
+10/2024,Production,Plant Germany,Maintenance,Plan,78808
+10/2024,Production,Plant Germany,Maintenance,Actual,79062
+11/2024,Production,Plant Germany,Maintenance,Plan,78808
+11/2024,Production,Plant Germany,Maintenance,Actual,77046
+12/2024,Production,Plant Germany,Maintenance,Plan,78808
+12/2024,Production,Plant Germany,Maintenance,Actual,79584
+01/2025,Production,Plant Germany,Maintenance,Plan,81667
+01/2025,Production,Plant Germany,Maintenance,Actual,84831
+02/2025,Production,Plant Germany,Maintenance,Plan,81667
+02/2025,Production,Plant Germany,Maintenance,Actual,86687
+03/2025,Production,Plant Germany,Maintenance,Plan,81667
+03/2025,Production,Plant Germany,Maintenance,Actual,85823
+04/2025,Production,Plant Germany,Maintenance,Plan,81667
+04/2025,Production,Plant Germany,Maintenance,Actual,83836
+05/2025,Production,Plant Germany,Maintenance,Plan,81667
+05/2025,Production,Plant Germany,Maintenance,Actual,87251
+06/2025,Production,Plant Germany,Maintenance,Plan,81667
+06/2025,Production,Plant Germany,Maintenance,Actual,83558
+07/2025,Production,Plant Germany,Maintenance,Plan,81667
+07/2025,Production,Plant Germany,Maintenance,Actual,82671
+07/2025,Production,Plant Germany,Maintenance,Actual,82671
+08/2025,Production,Plant Germany,Maintenance,Plan,81667
+08/2025,Production,Plant Germany,Maintenance,Actual,84657
+09/2025,Production,Plant Germany,Maintenance,Plan,81667
+09/2025,Production,Plant Germany,Maintenance,Actual,82436
+10/2025,Production,Plant Germany,Maintenance,Plan,81667
+10/2025,Production,Plant Germany,Maintenance,Actual,86531
+11/2025,Production,Plant Germany,Maintenance,Plan,81667
+11/2025,Production,Plant Germany,Maintenance,Actual,84925
+12/2025,Production,Plant Germany,Maintenance,Plan,81667
+12/2025,Production,Plant Germany,Maintenance,Plan,81667
+12/2025,Production,Plant Germany,Maintenance,Actual,85979
+01/2024,Production,Plant Poland,Personnel,Plan,168875
+01/2024,Production,Plant Poland,Personnel,Actual,173329
+02/2024,Production,Plant Poland,Personnel,Plan,168875
+02/2024,Production,Plant Poland,Personnel,Actual,170779
+03/2024,Production,Plant Poland,Personnel,Plan,168875
+03/2024,Production,Plant Poland,Personnel,Actual,171194
+04/2024,Production,Plant Poland,Personnel,Plan,168875
+04/2024,Production,Plant Poland,Personnel,Actual,171209
+05/2024,Production,Plant Poland,Personnel,Plan,168875
+05/2024,Production,Plant Poland,Personnel,Actual,170251
+06/2024,Production,Plant Poland,Personnel,Plan,168875
+06/2024,Production,Plant Poland,Personnel,Actual,173994
+07/2024,Production,Plant Poland,Personnel,Plan,168875
+07/2024,Production,Plant Poland,Personnel,Actual,170079
+08/2024,Production,Plant Poland,Personnel,Plan,168875
+08/2024,Production,Plant Poland,Personnel,Actual,170505
+09/2024,Production,Plant Poland,Personnel,Plan,168875
+09/2024,Production,Plant Poland,Personnel,Actual,176364
+10/2024,Production,Plant Poland,Personnel,Plan,168875
+10/2024,Production,Plant Poland,Personnel,Actual,170276
+10/2024,Production,Plant Poland,Personnel,Actual,170276
+11/2024,Production,Plant Poland,Personnel,Plan,168875
+11/2024,Production,Plant Poland,Personnel,Actual,172442
+12/2024,Production,Plant Poland,Personnel,Plan,168875
+12/2024,Production,Plant Poland,Personnel,Actual,168583
+01/2025,Production,Plant Poland,Personnel,Plan,175000
+01/2025,Production,Plant Poland,Personnel,Actual,181548
+02/2025,Production,Plant Poland,Personnel,Plan,175000
+02/2025,Production,Plant Poland,Personnel,Actual,173242
+03/2025,Production,Plant Poland,Personnel,Plan,175000
+03/2025,Production,Plant Poland,Personnel,Actual,176472
+04/2025,Production,Plant Poland,Personnel,Plan,175000
+04/2025,Production,Plant Poland,Personnel,Actual,170712
+05/2025,Production,Plant Poland,Personnel,Plan,175000
+05/2025,Production,Plant Poland,Personnel,Actual,184481
+06/2025,PRODUCTION,Plant Poland,Personnel,Plan,175000
+06/2025,Production,Plant Poland,Personnel,Actual,171247
+07/2025,Production,Plant Poland,Personnel,Plan,175000
+07/2025,Production,Plant Poland,Personnel,Actual,175984
+08/2025,Production,Plant Poland,Personnel,Plan,175000
+08/2025,Production,Plant Poland,Personnel,Actual,183291
+09/2025,Production,Plant Poland,Personnel,Plan,175000
+09/2025,Production,Plant Poland,Personnel,Actual,177559
+10/2025,Production,Plant Poland,Personnel,Plan,175000
+10/2025,Production,Plant Poland,Personnel,Actual,177207
+11/2025,Production,Plant Poland,Personnel,Plan,175000
+11/2025,Production,Plant Poland,Personnel,Actual,184937
+12/2025,Production,Plant Poland,Personnel,Plan,175000
+12/2025,Production,Plant Poland,Personnel,Actual,179442
+01/2024,Production,Plant Poland,Energy,Plan,55584
+01/2024,Production,Plant Poland,Energy,Actual,56102
+02/2024,Production,Plant Poland,Energy,Plan,51467
+02/2024,Production,Plant Poland,Energy,Actual,52150
+03/2024,Production,Plant Poland,Energy,Plan,54040
+03/2024,Production,Plant Poland,Energy,Actual,55390
+04/2024,Production,Plant Poland,Energy,Plan,54040
+04/2024,Production,Plant Poland,Energy,Actual,54858
+05/2024,Production,Plant Poland,Energy,Plan,51467
+05/2024,Production,Plant Poland,Energy,Actual,53098
+06/2024,Production,Plant Poland,Energy,Plan,49923
+06/2024,Production,Plant Poland,Energy,Actual,51494
+07/2024,Production,Plant Poland,Energy,Plan,47864
+07/2024,Production,Plant Poland,Energy,Actual,50957
+08/2024,Production,Plant Poland,Energy,Plan,43747
+08/2024,Production,Plant Poland,Energy,Actual,45440
+09/2024,Production,Plant Poland,Energy,Plan,49923
+09/2024,Production,Plant Poland,Energy,Actual,51997
+10/2024,Production,Plant Poland,Energy,Plan,52496
+10/2024,Production,Plant Poland,Energy,Actual,56450
+11/2024,Production,Plant Poland,Energy,Plan,54040
+11/2024,Production,Plant Poland,Energy,Actual,57664
+12/2024,Production,Plant Poland,Energy,Plan,53011
+12/2024,Production,Plant Poland,Energy,Actual,53648
+01/2025,Production,Plant Poland,Energy,Plan,57600
+01/2025,Production,Plant Poland,Energy,Actual,65051
+02/2025,Production,Plant Poland,Energy,Plan,53333
+02/2025,Production,Plant Poland,Energy,Actual,58120
+03/2025,Production,Plant Poland,Energy,Plan,56000
+03/2025,Production,Plant Poland,Energy,Actual,61797
+04/2025,Production,Plant Poland,Energy,Plan,56000
+04/2025,Production,Plant Poland,Energy,Actual,60765
+05/2025,Production,Plant Poland,Energy,Plan,53333
+05/2025,Production,Plant Poland,Energy,Actual,58837
+06/2025,Production,Plant Poland,Energy,Plan,51733
+06/2025,Production,Plant Poland,Energy,Actual,57417
+07/2025,Production,Plant Poland,Energy,Plan,49600
+07/2025,Production,Plant Poland,Energy,Actual,53219
+08/2025,Production,Plant Poland,Energy,Plan,45333
+08/2025,Production,Plant Poland,Energy,Actual,50460
+09/2025,Production,Plant Poland,Energy,Plan,51733
+09/2025,Production,Plant Poland,Energy,Actual,56644
+10/2025,Production,Plant Poland,Energy,Plan,54400
+10/2025,Production,Plant Poland,Energy,Actual,59962
+11/2025,Production,Plant Poland,Energy,Plan,56000
+11/2025,Production,Plant Poland,Energy,Actual,60849
+12/2025,Production,Plant Poland,Energy,Plan,54933
+12/2025,Production,Plant Poland,Energy,Actual,59252
+01/2024,Production,Plant Poland,Maintenance,Plan,33775
+01/2024,Production,Plant Poland,Maintenance,Actual,34363
+02/2024,Production,Plant Poland,Maintenance,Plan,33775
+02/2024,Production,Plant Poland,Maintenance,Actual,34909
+03/2024,Production,Plant Poland,Maintenance,Plan,33775
+03/2024,Production,Plant Poland,Maintenance,Actual,34038
+04/2024,Production,Plant Poland,Maintenance,Plan,33775
+04/2024,Production,Plant Poland,Maintenance,Actual,34966
+05/2024,Production,Plant Poland,Maintenance,Plan,33775
+05/2024,Production,Plant Poland,Maintenance,Actual,34235
+06/2024,Production,Plant Poland,Maintenance,Plan,33775
+06/2024,Production,Plant Poland,Maintenance,Actual,32991
+07/2024,Production,Plant Poland,Maintenance,Plan,33775
+07/2024,Production,Plant Poland,Maintenance,Actual,34920
+08/2024,Production,Plant Poland,Maintenance,Plan,33775
+08/2024,Production,Plant Poland,Maintenance,Actual,33713
+09/2024,Production,Plant Poland,Maintenance,Plan,33775
+09/2024,Production,Plant Poland,Maintenance,Actual,35794
+10/2024,Production,Plant Poland,Maintenance,Plan,33775
+10/2024,Production,Plant Poland,Maintenance,Plan,33775
+10/2024,Production,Plant Poland,Maintenance,Actual,34714
+11/2024,Production,Plant Poland,Maintenance,Plan,33775
+11/2024,Production,Plant Poland,Maintenance,Actual,34114
+12/2024,Production,Plant Poland,Maintenance,Plan,33775
+12/2024,Production,Plant Poland,Maintenance,Actual,32441
+01/2025,Production,Plant Poland,Maintenance,Plan,35000
+01/2025,Production,Plant Poland,Maintenance,Actual,37063
+02/2025,Production,Plant Poland,Maintenance,Plan,35000
+02/2025,Production,Plant Poland,Maintenance,Actual,36566
+03/2025,Production,Plant Poland,Maintenance,Plan,35000
+03/2025,Production,Plant Poland,Maintenance,Actual,36205
+04/2025,Production,Plant Poland,Maintenance,Plan,35000
+04/2025,Production,Plant Poland,Maintenance,Actual,37285
+05/2025,Production,Plant Poland,Maintenance,Plan,35000
+05/2025,Production,Plant Poland,Maintenance,Actual,35210
+06/2025,Production,Plant Poland,Maintenance,Plan,35000
+06/2025,Production,Plant Poland,Maintenance,Actual,36092
+07/2025,Production,Plant Poland,Maintenance,Plan,35000
+07/2025,Production,Plant Poland,Maintenance,Actual,36031
+08/2025,Production,Plant Poland,Maintenance,Plan,35000
+08/2025,Production,Plant Poland,Maintenance,Actual,35384
+09/2025,Production,Plant Poland,Maintenance,Plan,35000
+09/2025,Production,Plant Poland,Maintenance,Actual,36575
+10/2025,Production,Plant Poland,Maintenance,Plan,35000
+10/2025,Production,Plant Poland,Maintenance,Actual,35398
+11/2025,Production,Plant Poland,Maintenance,Plan,35000
+11/2025,Production,Plant Poland,Maintenance,Actual,34709
+12/2025,Production,Plant Poland,Maintenance,Plan,35000
+12/2025,Production,Plant Poland,Maintenance,Actual,35311
+01/2024,Production,Plant Czechia,Personnel,Plan,120625
+01/2024,Production,Plant Czechia,Personnel,Actual,121591
+02/2024,Production,Plant Czechia,Personnel,Plan,120625
+02/2024,Production,Plant Czechia,Personnel,Actual,118978
+03/2024,Production,Plant Czechia,Personnel,Plan,120625
+03/2024,Production,Plant Czechia,Personnel,Actual,121829
+04/2024,Production,Plant Czechia,Personnel,Plan,120625
+04/2024,Production,Plant Czechia,Personnel,Actual,121237
+05/2024,Production,Plant Czechia,Personnel,Plan,120625
+05/2024,Production,Plant Czechia,Personnel,Actual,120970
+06/2024,Production,Plant Czechia,Personnel,Plan,120625
+06/2024,Production,Plant Czechia,Personnel,Actual,119277
+07/2024,Production,Plant Czechia,Personnel,Plan,120625
+07/2024,Production,Plant Czechia,Personnel,Actual,123632
+08/2024,Production,Plant Czechia,Personnel,Plan,120625
+08/2024,Production,Plant Czechia,Personnel,Actual,122123
+09/2024,Production,Plant Czechia,Personnel,Plan,120625
+09/2024,Production,Plant Czechia,Personnel,Actual,123186
+10/2024,Production,Plant Czechia,Personnel,Plan,120625
+10/2024,Production,Plant Czechia,Personnel,Actual,118040
+11/2024,Production,Plant Czechia,Personnel,Plan,120625
+11/2024,Production,Plant Czechia,Personnel,Actual,115065
+12/2024,Production,Plant Czechia,Personnel,Plan,120625
+12/2024,Production,Plant Czechia,Personnel,Actual,119899
+01/2025,Production,Plant Czechia,Personnel,Plan,125000
+01/2025,Production,Plant Czechia,Personnel,Actual,124704
+02/2025,Production,Plant Czechia,Personnel,Plan,125000
+02/2025,Production,Plant Czechia,Personnel,Actual,123142
+03/2025,Production,Plant Czechia,Personnel,Plan,125000
+03/2025,Production,Plant Czechia,Personnel,Actual,126801
+04/2025,Production,Plant Czechia,Personnel,Plan,125000
+04/2025,Production,Plant Czechia,Personnel,Actual,121677
+05/2025,Production,Plant Czechia,Personnel,Plan,125000
+05/2025,Production,Plant Czechia,Personnel,Actual,124372
+06/2025,Production,Plant Czechia,Personnel,Plan,125000
+06/2025,Production,Plant Czechia,Personnel,Actual,127589
+07/2025,Production,Plant Czechia,Personnel,Plan,125000
+07/2025,Production,Plant Czechia,Personnel,Actual,126598
+08/2025,Production,Plant Czechia,Personnel,Plan,125000
+08/2025,Production,Plant Czechia,Personnel,Actual,130179
+09/2025,Production,Plant Czechia,Personnel,Plan,125000
+09/2025,Production,Plant Czechia,Personnel,Actual,132705
+10/2025,Production,Plant Czechia,Personnel,Plan,125000
+10/2025,Production,Plant Czechia,Personnel,Actual,121272
+11/2025,Production,Plant Czechia,Personnel,Plan,125000
+11/2025,Production,Plant Czechia,Personnel,Actual,129942
+12/2025,Production,Plant Czechia,Personnel,Plan,125000
+12/2025,Production,Plant Czechia,Personnel,Actual,128772
+01/2024,Production,Plant Czechia,Energy,Plan,41688
+01/2024,Production,Plant Czechia,Energy,Actual,44117
+02/2024,Production,Plant Czechia,Energy,Plan,38600
+02/2024,Production,Plant Czechia,Energy,Actual,37078
+03/2024,Production,Plant Czechia,Energy,Plan,40530
+03/2024,Production,Plant Czechia,Energy,Actual,42842
+04/2024,Production,Plant Czechia,Energy,Plan,40530
+04/2024,Production,Plant Czechia,Energy,Actual,44683
+05/2024,Production,Plant Czechia,Energy,Plan,38600
+05/2024,Production,Plant Czechia,Energy,Actual,41252
+06/2024,Production,Plant Czechia,Energy,Plan,37442
+06/2024,Production,Plant Czechia,Energy,Actual,36183
+07/2024,Production,Plant Czechia,Energy,Plan,35898
+07/2024,Production,Plant Czechia,Energy,Actual,37674
+08/2024,Production,Plant Czechia,Energy,Plan,32810
+08/2024,Production,Plant Czechia,Energy,Actual,33014
+09/2024,Production,Plant Czechia,Energy,Plan,37442
+09/2024,Production,Plant Czechia,Energy,Actual,38457
+10/2024,Production,Plant Czechia,Energy,Plan,39372
+10/2024,Production,Plant Czechia,Energy,Actual,40883
+11/2024,Production,Plant Czechia,Energy,Plan,40530
+11/2024,Production,Plant Czechia,Energy,Actual,41858
+12/2024,Production,Plant Czechia,Energy,Plan,39758
+12/2024,Production,Plant Czechia,Energy,Actual,40150
+01/2025,Production,Plant Czechia,Energy,Plan,43200
+01/2025,Production,Plant Czechia,Energy,Actual,45104
+02/2025,Production,Plant Czechia,Energy,Plan,40000
+02/2025,Production,Plant Czechia,Energy,Actual,43055
+03/2025,Production,Plant Czechia,Energy,Plan,42000
+03/2025,Production,Plant Czechia,Energy,Actual,45619
+04/2025,Production,Plant Czechia,Energy,Plan,42000
+04/2025,Production,Plant Czechia,Energy,Actual,44230
+05/2025,Production,Plant Czechia,Energy,Plan,40000
+05/2025,Production,Plant Czechia,Energy,Actual,45318
+06/2025,Production,Plant Czechia,Energy,Plan,38800
+06/2025,PRODUCTION,Plant Czechia,Energy,Actual,43625
+07/2025,Production,Plant Czechia,Energy,Plan,37200
+07/2025,Production,Plant Czechia,Energy,Actual,41661
+08/2025,Production,Plant Czechia,Energy,Plan,34000
+08/2025,Production,Plant Czechia,Energy,Actual,36764
+09/2025,Production,Plant Czechia,Energy,Plan,38800
+09/2025,Production,Plant Czechia,Energy,Actual,40686
+10/2025,Production,Plant Czechia,Energy,Plan,40800
+10/2025,Production,Plant Czechia,Energy,Actual,46117
+11/2025,Production,Plant Czechia,Energy,Plan,42000
+11/2025,Production,Plant Czechia,Energy,Actual,45591
+12/2025,Production,Plant Czechia,Energy,Plan,41200
+12/2025,Production,Plant Czechia,Energy,Actual,46135
+01/2024,Production,Plant Czechia,Maintenance,Plan,24125
+01/2024,Production,Plant Czechia,Maintenance,Actual,22871
+02/2024,Production,Plant Czechia,Maintenance,Plan,24125
+02/2024,Production,Plant Czechia,Maintenance,Actual,24837
+03/2024,Production,Plant Czechia,Maintenance,Plan,24125
+03/2024,Production,Plant Czechia,Maintenance,Actual,25023
+04/2024,Production,Plant Czechia,Maintenance,Plan,24125
+04/2024,Production,Plant Czechia,Maintenance,Actual,24513
+05/2024,Production,Plant Czechia,Maintenance,Plan,24125
+05/2024,Production,Plant Czechia,Maintenance,Actual,23573
+06/2024,Production,Plant Czechia,Maintenance,Plan,24125
+06/2024,Production,Plant Czechia,Maintenance,Actual,23895
+07/2024,Production,Plant Czechia,Maintenance,Plan,24125
+07/2024,Production,Plant Czechia,Maintenance,Actual,24610
+08/2024,Production,Plant Czechia,Maintenance,Plan,24125
+08/2024,Production,Plant Czechia,Maintenance,Actual,24729
+09/2024,Production,Plant Czechia,Maintenance,Plan,24125
+09/2024,Production,Plant Czechia,Maintenance,Actual,24471
+09/2024,Production,Plant Czechia,Maintenance,Actual,24471
+10/2024,Production,Plant Czechia,Maintenance,Plan,24125
+10/2024,Production,Plant Czechia,Maintenance,Actual,24003
+11/2024,Production,Plant Czechia,Maintenance,Plan,24125
+11/2024,Production,Plant Czechia,Maintenance,Actual,24806
+12/2024,Production,Plant Czechia,Maintenance,Plan,24125
+12/2024,Production,Plant Czechia,Maintenance,Actual,23954
+01/2025,Production,Plant Czechia,Maintenance,Plan,25000
+01/2025,Production,Plant Czechia,Maintenance,Actual,23604
+01/2025,Production,Plant Czechia,Maintenance,Actual,23604
+02/2025,Production,Plant Czechia,Maintenance,Plan,25000
+02/2025,Production,Plant Czechia,Maintenance,Actual,24071
+03/2025,Production,Plant Czechia,Maintenance,Plan,25000
+03/2025,Production,Plant Czechia,Maintenance,Actual,24185
+04/2025,Production,Plant Czechia,Maintenance,Plan,25000
+04/2025,Production,Plant Czechia,Maintenance,Actual,25250
+05/2025,Production,Plant Czechia,Maintenance,Plan,25000
+05/2025,Production,Plant Czechia,Maintenance,Actual,24637
+06/2025,Production,Plant Czechia,Maintenance,Plan,25000
+06/2025,Production,Plant Czechia,Maintenance,Actual,25033
+07/2025,Production,Plant Czechia,Maintenance,Plan,25000
+07/2025,Production,Plant Czechia,Maintenance,Actual,25344
+08/2025,Production,Plant Czechia,Maintenance,Plan,25000
+08/2025,Production,Plant Czechia,Maintenance,Actual,24612
+09/2025,Production,Plant Czechia,Maintenance,Plan,25000
+09/2025,Production,Plant Czechia,Maintenance,Plan,25000
+09/2025,Production,Plant Czechia,Maintenance,Actual,24401
+10/2025,Production,Plant Czechia,Maintenance,Plan,25000
+10/2025,Production,Plant Czechia,Maintenance,Actual,25293
+11/2025,Production,Plant Czechia,Maintenance,Plan,25000
+11/2025,Production,Plant Czechia,Maintenance,Actual,24489
+12/2025,Production,Plant Czechia,Maintenance,Plan,25000
+12/2025,Production,Plant Czechia,Maintenance,Actual,25808
+01/2024,Logistics,Plant Germany,Freight,Plan,338715
+01/2024,Logistics,Plant Germany,Freight,Actual,367898
+02/2024,Logistics,Plant Germany,Freight,Plan,313625
+02/2024,Logistics,Plant Germany,Freight,Actual,336119
+03/2024,Logistics,Plant Germany,Freight,Plan,329306
+03/2024,Logistics,Plant Germany,Freight,Actual,355704
+04/2024,Logistics,Plant Germany,Freight,Plan,329306
+04/2024,Logistics,Plant Germany,Freight,Actual,345307
+05/2024,Logistics,Plant Germany,Freight,Plan,313625
+05/2024,Logistics,Plant Germany,Freight,Actual,343526
+06/2024,Logistics,Plant Germany,Freight,Plan,304216
+06/2024,Logistics,Plant Germany,Freight,Actual,329466
+07/2024,Logistics,Plant Germany,Freight,Plan,291671
+07/2024,Logistics,Plant Germany,Freight,Actual,290353
+08/2024,Logistics,Plant Germany,Freight,Plan,266581
+08/2024,Logistics,Plant Germany,Freight,Actual,291244
+09/2024,Logistics,Plant Germany,Freight,Plan,304216
+09/2024,Logistics,Plant Germany,Freight,Actual,335287
+10/2024,Logistics,Plant Germany,Freight,Plan,319898
+10/2024,Logistics,Plant Germany,Freight,Actual,342634
+11/2024,Logistics,Plant Germany,Freight,Plan,329306
+11/2024,Logistics,Plant Germany,Freight,Actual,359153
+11/2024,Logistics,Plant Germany,Freight,Actual,359153
+12/2024,Logistics,Plant Germany,Freight,Plan,323034
+12/2024,Logistics,Plant Germany,Freight,Actual,358823
+01/2025,Logistics,Plant Germany,Freight,Plan,351000
+01/2025,Logistics,Plant Germany,Freight,Actual,429555
+02/2025,Logistics,Plant Germany,Freight,Plan,325000
+02/2025,Logistics,Plant Germany,Freight,Actual,396930
+03/2025,Logistics,Plant Germany,Freight,Plan,341250
+03/2025,Logistics,Plant Germany,Freight,Actual,419128
+04/2025,Logistics,Plant Germany,Freight,Plan,341250
+04/2025,Logistics,Plant Germany,Freight,Actual,405170
+05/2025,Logistics,Plant Germany,Freight,Plan,325000
+05/2025,Logistics,Plant Germany,Freight,Actual,385796
+06/2025,Logistics,Plant Germany,Freight,Plan,315250
+06/2025,Logistics,Plant Germany,Freight,Actual,354812
+07/2025,Logistics,Plant Germany,Freight,Plan,302250
+07/2025,Logistics,Plant Germany,Freight,Actual,345115
+08/2025,Logistics,Plant Germany,Freight,Plan,276250
+08/2025,Logistics,Plant Germany,Freight,Actual,322296
+09/2025,Logistics,Plant Germany,Freight,Plan,315250
+09/2025,Logistics,Plant Germany,Freight,Actual,370912
+10/2025,Logistics,Plant Germany,Freight,Plan,331500
+10/2025,Logistics,Plant Germany,Freight,Actual,399460
+11/2025,Logistics,Plant Germany,Freight,Plan,341250
+11/2025,Logistics,Plant Germany,Freight,Actual,404535
+12/2025,Logistics,Plant Germany,Freight,Plan,334750
+12/2025,Logistics,Plant Germany,Freight,Actual,379477
+01/2024,Logistics,Plant Poland,Freight,Plan,147645
+01/2024,Logistics,Plant Poland,Freight,Actual,161325
+02/2024,Logistics,Plant Poland,Freight,Plan,136708
+02/2024,Logistics,Plant Poland,Freight,Actual,140730
+03/2024,Logistics,Plant Poland,Freight,Plan,143544
+03/2024,Logistics,Plant Poland,Freight,Actual,148525
+04/2024,Logistics,Plant Poland,Freight,Plan,143544
+04/2024,Logistics,Plant Poland,Freight,Actual,154431
+05/2024,Logistics,Plant Poland,Freight,Plan,136708
+05/2024,Logistics,Plant Poland,Freight,Actual,147308
+06/2024,Logistics,Plant Poland,Freight,Plan,132607
+06/2024,Logistics,Plant Poland,Freight,Actual,140643
+06/2024,Logistics,Plant Poland,Freight,Actual,140643
+07/2024,Logistics,Plant Poland,Freight,Plan,127139
+07/2024,Logistics,Plant Poland,Freight,Actual,137953
+08/2024,Logistics,Plant Poland,Freight,Plan,116202
+08/2024,Logistics,Plant Poland,Freight,Actual,116082
+09/2024,Logistics,Plant Poland,Freight,Plan,132607
+09/2024,Logistics,Plant Poland,Freight,Actual,137205
+10/2024,Logistics,Plant Poland,Freight,Plan,139443
+10/2024,Logistics,Plant Poland,Freight,Actual,147320
+11/2024,Logistics,Plant Poland,Freight,Plan,143544
+11/2024,Logistics,Plant Poland,Freight,Actual,148357
+12/2024,Logistics,Plant Poland,Freight,Plan,140810
+12/2024,Logistics,Plant Poland,Freight,Actual,145017
+01/2025,Logistics,Plant Poland,Freight,Plan,153000
+01/2025,Logistics,Plant Poland,Freight,Actual,172491
+02/2025,Logistics,Plant Poland,Freight,Plan,141667
+02/2025,Logistics,Plant Poland,Freight,Actual,158761
+03/2025,Logistics,Plant Poland,Freight,Plan,148750
+03/2025,Logistics,Plant Poland,Freight,Actual,165816
+04/2025,Logistics,Plant Poland,Freight,Plan,148750
+04/2025,Logistics,Plant Poland,Freight,Actual,174303
+05/2025,Logistics,Plant Poland,Freight,Plan,141667
+05/2025,Logistics,Plant Poland,Freight,Actual,163087
+06/2025,Logistics,Plant Poland,Freight,Plan,137417
+06/2025,Logistics,Plant Poland,Freight,Actual,154501
+07/2025,Logistics,Plant Poland,Freight,Plan,131750
+07/2025,Logistics,Plant Poland,Freight,Actual,147398
+08/2025,Logistics,Plant Poland,Freight,Plan,120417
+08/2025,Logistics,Plant Poland,Freight,Actual,138368
+09/2025,Logistics,Plant Poland,Freight,Plan,137417
+09/2025,Logistics,Plant Poland,Freight,Actual,162973
+10/2025,Logistics,Plant Poland,Freight,Plan,144500
+10/2025,Logistics,Plant Poland,Freight,Actual,160761
+11/2025,Logistics,Plant Poland,Freight,Plan,148750
+11/2025,Logistics,Plant Poland,Freight,Actual,169615
+12/2025,Logistics,Plant Poland,Freight,Plan,145917
+12/2025,Logistics,Plant Poland,Freight,Actual,169978
+01/2024,Logistics,Plant Czechia,Freight,Plan,95535
+01/2024,Logistics,Plant Czechia,Freight,Actual,95009
+02/2024,Logistics,Plant Czechia,Freight,Plan,88458
+02/2024,Logistics,Plant Czechia,Freight,Actual,93507
+03/2024,Logistics,Plant Czechia,Freight,Plan,92881
+03/2024,Logistics,Plant Czechia,Freight,Actual,95941
+04/2024,Logistics,Plant Czechia,Freight,Plan,92881
+04/2024,Logistics,Plant Czechia,Freight,Actual,97529
+05/2024,Logistics,Plant Czechia,Freight,Plan,88458
+05/2024,Logistics,Plant Czechia,Freight,Actual,92301
+06/2024,Logistics,Plant Czechia,Freight,Plan,85805
+06/2024,Logistics,Plant Czechia,Freight,Actual,91604
+07/2024,Logistics,Plant Czechia,Freight,Plan,82266
+07/2024,Logistics,Plant Czechia,Freight,Actual,83377
+08/2024,Logistics,Plant Czechia,Freight,Plan,75190
+08/2024,Logistics,Plant Czechia,Freight,Actual,79171
+09/2024,Logistics,Plant Czechia,Freight,Plan,85805
+09/2024,Logistics,Plant Czechia,Freight,Actual,92678
+10/2024,Logistics,Plant Czechia,Freight,Plan,90228
+10/2024,Logistics,Plant Czechia,Freight,Actual,100810
+11/2024,Logistics,Plant Czechia,Freight,Plan,92881
+11/2024,Logistics,Plant Czechia,Freight,Actual,99088
+12/2024,Logistics,Plant Czechia,Freight,Plan,91112
+12/2024,Logistics,Plant Czechia,Freight,Actual,99766
+01/2025,Logistics,Plant Czechia,Freight,Plan,99000
+01/2025,Logistics,Plant Czechia,Freight,Actual,116478
+02/2025,Logistics,Plant Czechia,Freight,Plan,91667
+02/2025,Logistics,Plant Czechia,Freight,Actual,107915
+03/2025,Logistics,Plant Czechia,Freight,Plan,96250
+03/2025,Logistics,Plant Czechia,Freight,Actual,108557
+04/2025,Logistics,Plant Czechia,Freight,Plan,96250
+04/2025,Logistics,Plant Czechia,Freight,Actual,108068
+05/2025,Logistics,Plant Czechia,Freight,Plan,91667
+05/2025,Logistics,Plant Czechia,Freight,Actual,106800
+06/2025,Logistics,Plant Czechia,Freight,Plan,88917
+06/2025,Logistics,Plant Czechia,Freight,Actual,100730
+07/2025,Logistics,Plant Czechia,Freight,Plan,85250
+07/2025,Logistics,Plant Czechia,Freight,Actual,96448
+08/2025,Logistics,Plant Czechia,Freight,Plan,77917
+08/2025,Logistics,Plant Czechia,Freight,Actual,89130
+09/2025,Logistics,Plant Czechia,Freight,Plan,88917
+09/2025,Logistics,Plant Czechia,Freight,Actual,103118
+10/2025,Logistics,Plant Czechia,Freight,Plan,93500
+10/2025,Logistics,Plant Czechia,Freight,Actual,105003
+10/2025,Logistics,Plant Czechia,Freight,Actual,105003
+11/2025,Logistics,Plant Czechia,Freight,Plan,96250
+11/2025,Logistics,Plant Czechia,Freight,Actual,106470
+12/2025,Logistics,Plant Czechia,Freight,Plan,94417
+12/2025,Logistics,Plant Czechia,Freight,Actual,109321
+01/2024,Logistics,Headquarters,Personnel,Plan,104542
+01/2024,Logistics,Headquarters,Personnel,Actual,107510
+02/2024,Logistics,Headquarters,Personnel,Plan,104542
+02/2024,Logistics,Headquarters,Personnel,Actual,100932
+03/2024,Logistics,Headquarters,Personnel,Plan,104542
+03/2024,LOGISTICS,Headquarters,Personnel,Actual,101043
+04/2024,Logistics,Headquarters,Personnel,Plan,104542
+04/2024,Logistics,Headquarters,Personnel,Actual,102117
+05/2024,Logistics,Headquarters,Personnel,Plan,104542
+05/2024,Logistics,Headquarters,Personnel,Actual,102918
+06/2024,Logistics,Headquarters,Personnel,Plan,104542
+06/2024,Logistics,Headquarters,Personnel,Actual,102425
+07/2024,Logistics,Headquarters,Personnel,Plan,104542
+07/2024,Logistics,Headquarters,Personnel,Actual,104924
+08/2024,Logistics,Headquarters,Personnel,Plan,104542
+08/2024,Logistics,Headquarters,Personnel,Actual,107586
+09/2024,Logistics,Headquarters,Personnel,Plan,104542
+09/2024,Logistics,Headquarters,Personnel,Actual,101740
+09/2024,Logistics,Headquarters,Personnel,Actual,101740
+10/2024,Logistics,Headquarters,Personnel,Plan,104542
+10/2024,Logistics,Headquarters,Personnel,Actual,108191
+11/2024,Logistics,Headquarters,Personnel,Plan,104542
+11/2024,Logistics,Headquarters,Personnel,Actual,100183
+12/2024,Logistics,Headquarters,Personnel,Plan,104542
+12/2024,Logistics,Headquarters,Personnel,Actual,104980
+01/2025,Logistics,Headquarters,Personnel,Plan,108333
+01/2025,Logistics,Headquarters,Personnel,Actual,105887
+02/2025,Logistics,Headquarters,Personnel,Plan,108333
+02/2025,Logistics,Headquarters,Personnel,Actual,105564
+03/2025,Logistics,Headquarters,Personnel,Plan,108333
+03/2025,Logistics,Headquarters,Personnel,Actual,108272
+04/2025,Logistics,Headquarters,Personnel,Plan,108333
+04/2025,Logistics,Headquarters,Personnel,Actual,102080
+05/2025,Logistics,Headquarters,Personnel,Plan,108333
+05/2025,Logistics,Headquarters,Personnel,Actual,112930
+06/2025,Logistics,Headquarters,Personnel,Plan,108333
+06/2025,Logistics,Headquarters,Personnel,Actual,110284
+07/2025,Logistics,Headquarters,Personnel,Plan,108333
+07/2025,Logistics,Headquarters,Personnel,Actual,109999
+08/2025,Logistics,Headquarters,Personnel,Plan,108333
+08/2025,Logistics,Headquarters,Personnel,Actual,105844
+09/2025,Logistics,Headquarters,Personnel,Plan,108333
+09/2025,Logistics,Headquarters,Personnel,Actual,108369
+10/2025,Logistics,Headquarters,Personnel,Plan,108333
+10/2025,Logistics,Headquarters,Personnel,Actual,108001
+10/2025,Logistics,Headquarters,Personnel,Actual,108001
+11/2025,Logistics,Headquarters,Personnel,Plan,108333
+11/2025,LOGISTICS,Headquarters,Personnel,Actual,109305
+12/2025,Logistics,Headquarters,Personnel,Plan,108333
+12/2025,Logistics,Headquarters,Personnel,Actual,102289
+01/2024,Sales,Sales offices,Personnel,Plan,546833
+01/2024,Sales,Sales offices,Personnel,Actual,528312
+02/2024,Sales,Sales offices,Personnel,Plan,546833
+02/2024,Sales,Sales offices,Personnel,Actual,563336
+03/2024,Sales,Sales offices,Personnel,Plan,546833
+03/2024,Sales,Sales offices,Personnel,Actual,558626
+04/2024,Sales,Sales offices,Personnel,Plan,546833
+04/2024,Sales,Sales offices,Personnel,Actual,543761
+05/2024,Sales,Sales offices,Personnel,Plan,546833
+05/2024,Sales,Sales offices,Personnel,Actual,540030
+06/2024,Sales,Sales offices,Personnel,Plan,546833
+06/2024,Sales,Sales offices,Personnel,Actual,533397
+07/2024,Sales,Sales offices,Personnel,Plan,546833
+07/2024,Sales,Sales offices,Personnel,Actual,533359
+08/2024,Sales,Sales offices,Personnel,Plan,546833
+08/2024,SALES,Sales offices,Personnel,Actual,551919
+09/2024,Sales,Sales offices,Personnel,Plan,546833
+09/2024,Sales,Sales offices,Personnel,Actual,548321
+10/2024,Sales,Sales offices,Personnel,Plan,546833
+10/2024,Sales,Sales offices,Personnel,Actual,544795
+11/2024,Sales,Sales offices,Personnel,Plan,546833
+11/2024,Sales,Sales offices,Personnel,Actual,561325
+12/2024,Sales,Sales offices,Personnel,Plan,546833
+12/2024,Sales,Sales offices,Personnel,Plan,546833
+12/2024,Sales,Sales offices,Personnel,Actual,550633
+01/2025,Sales,Sales offices,Personnel,Plan,566667
+01/2025,Sales,Sales offices,Personnel,Actual,552900
+01/2025,Sales,Sales offices,Personnel,Actual,552900
+02/2025,Sales,Sales offices,Personnel,Plan,566667
+02/2025,Sales,Sales offices,Personnel,Actual,549453
+03/2025,Sales,Sales offices,Personnel,Plan,566667
+03/2025,Sales,Sales offices,Personnel,Actual,534218
+04/2025,Sales,Sales offices,Personnel,Plan,566667
+04/2025,Sales,Sales offices,Personnel,Actual,530627
+05/2025,Sales,Sales offices,Personnel,Plan,566667
+05/2025,Sales,Sales offices,Personnel,Actual,544797
+06/2025,Sales,Sales offices,Personnel,Plan,566667
+06/2025,Sales,Sales offices,Personnel,Actual,507507
+07/2025,Sales,Sales offices,Personnel,Plan,566667
+07/2025,Sales,Sales offices,Personnel,Actual,530984
+08/2025,Sales,Sales offices,Personnel,Plan,566667
+08/2025,Sales,Sales offices,Personnel,Actual,539934
+09/2025,SALES,Sales offices,Personnel,Plan,566667
+09/2025,Sales,Sales offices,Personnel,Actual,552212
+10/2025,Sales,Sales offices,Personnel,Plan,566667
+10/2025,Sales,Sales offices,Personnel,Actual,503717
+11/2025,Sales,Sales offices,Personnel,Plan,566667
+11/2025,Sales,Sales offices,Personnel,Actual,557487
+12/2025,Sales,Sales offices,Personnel,Plan,566667
+12/2025,Sales,Sales offices,Personnel,Actual,531329
+01/2024,Sales,Sales offices,Travel,Plan,57900
+01/2024,Sales,Sales offices,Travel,Actual,48228
+02/2024,Sales,Sales offices,Travel,Plan,57900
+02/2024,Sales,Sales offices,Travel,Actual,49913
+03/2024,Sales,Sales offices,Travel,Plan,57900
+03/2024,Sales,Sales offices,Travel,Actual,46779
+04/2024,Sales,Sales offices,Travel,Plan,57900
+04/2024,Sales,Sales offices,Travel,Actual,50423
+05/2024,Sales,Sales offices,Travel,Plan,57900
+05/2024,Sales,Sales offices,Travel,Actual,50785
+06/2024,Sales,Sales offices,Travel,Plan,57900
+06/2024,Sales,Sales offices,Travel,Actual,44272
+07/2024,Sales,Sales offices,Travel,Plan,57900
+07/2024,Sales,Sales offices,Travel,Actual,46171
+08/2024,Sales,Sales offices,Travel,Plan,57900
+08/2024,Sales,Sales offices,Travel,Actual,48951
+09/2024,Sales,Sales offices,Travel,Plan,57900
+09/2024,Sales,Sales offices,Travel,Actual,52702
+10/2024,Sales,Sales offices,Travel,Plan,57900
+10/2024,Sales,Sales offices,Travel,Actual,61295
+11/2024,Sales,Sales offices,Travel,Plan,57900
+11/2024,Sales,Sales offices,Travel,Actual,54696
+12/2024,Sales,Sales offices,Travel,Plan,57900
+12/2024,Sales,Sales offices,Travel,Actual,126786
+01/2025,Sales,Sales offices,Travel,Plan,60000
+01/2025,Sales,Sales offices,Travel,Actual,49888
+02/2025,Sales,Sales offices,Travel,Plan,60000
+02/2025,Sales,Sales offices,Travel,Actual,56336
+02/2025,Sales,Sales offices,Travel,Actual,56336
+03/2025,Sales,Sales offices,Travel,Plan,60000
+03/2025,Sales,Sales offices,Travel,Actual,49534
+04/2025,Sales,Sales offices,Travel,Plan,60000
+04/2025,Sales,Sales offices,Travel,Actual,55934
+05/2025,Sales,Sales offices,Travel,Plan,60000
+05/2025,Sales,Sales offices,Travel,Actual,49020
+06/2025,Sales,Sales offices,Travel,Plan,60000
+06/2025,Sales,Sales offices,Travel,Actual,50516
+07/2025,Sales,Sales offices,Travel,Plan,60000
+07/2025,Sales,Sales offices,Travel,Actual,54263
+08/2025,Sales,Sales offices,Travel,Plan,60000
+08/2025,Sales,Sales offices,Travel,Actual,49177
+09/2025,Sales,Sales offices,Travel,Plan,60000
+09/2025,Sales,Sales offices,Travel,Actual,48463
+10/2025,Sales,Sales offices,Travel,Plan,60000
+10/2025,Sales,Sales offices,Travel,Actual,52987
+11/2025,Sales,Sales offices,Travel,Plan,60000
+11/2025,Sales,Sales offices,Travel,Actual,52288
+12/2025,Sales,Sales offices,Travel,Plan,60000
+12/2025,Sales,Sales offices,Travel,Actual,131538
+01/2024,Sales,Sales offices,External services,Plan,36992
+01/2024,Sales,Sales offices,External services,Actual,34590
+02/2024,Sales,Sales offices,External services,Plan,36992
+02/2024,Sales,Sales offices,External services,Actual,32380
+03/2024,Sales,Sales offices,External services,Plan,36992
+03/2024,Sales,Sales offices,External services,Actual,30066
+04/2024,Sales,Sales offices,External services,Plan,36992
+04/2024,Sales,Sales offices,External services,Actual,34290
+05/2024,Sales,Sales offices,External services,Plan,36992
+05/2024,Sales,Sales offices,External services,Actual,35435
+06/2024,Sales,Sales offices,External services,Plan,36992
+06/2024,Sales,Sales offices,External services,Actual,32745
+07/2024,Sales,Sales offices,External services,Plan,36992
+07/2024,Sales,Sales offices,External services,Actual,31139
+08/2024,Sales,Sales offices,External services,Plan,36992
+08/2024,Sales,Sales offices,External services,Actual,34376
+09/2024,Sales,Sales offices,External services,Plan,36992
+09/2024,Sales,Sales offices,External services,Actual,33625
+10/2024,Sales,Sales offices,External services,Plan,36992
+10/2024,Sales,Sales offices,External services,Actual,32728
+11/2024,Sales,Sales offices,External services,Plan,36992
+11/2024,Sales,Sales offices,External services,Actual,33056
+12/2024,Sales,Sales offices,External services,Plan,36992
+12/2024,Sales,Sales offices,External services,Actual,81675
+01/2025,Sales,Sales offices,External services,Plan,38333
+01/2025,Sales,Sales offices,External services,Actual,37537
+02/2025,Sales,Sales offices,External services,Plan,38333
+02/2025,Sales,Sales offices,External services,Actual,34035
+03/2025,Sales,Sales offices,External services,Plan,38333
+03/2025,Sales,Sales offices,External services,Actual,34704
+04/2025,Sales,Sales offices,External services,Plan,38333
+04/2025,Sales,Sales offices,External services,Actual,36015
+05/2025,Sales,Sales offices,External services,Plan,38333
+05/2025,Sales,Sales offices,External services,Actual,36385
+06/2025,Sales,Sales offices,External services,Plan,38333
+06/2025,Sales,Sales offices,External services,Actual,38230
+07/2025,Sales,Sales offices,External services,Plan,38333
+07/2025,Sales,Sales offices,External services,Actual,37173
+08/2025,Sales,Sales offices,External services,Plan,38333
+08/2025,Sales,Sales offices,External services,Actual,32470
+09/2025,Sales,Sales offices,External services,Plan,38333
+09/2025,Sales,Sales offices,External services,Actual,39952
+10/2025,Sales,Sales offices,External services,Plan,38333
+10/2025,Sales,Sales offices,External services,Actual,32913
+11/2025,Sales,Sales offices,External services,Plan,38333
+11/2025,Sales,Sales offices,External services,Actual,33741
+12/2025,Sales,Sales offices,External services,Plan,38333
+12/2025,Sales,Sales offices,External services,Actual,72340
+01/2024,MARKETING,Headquarters,Personnel,Plan,120625
+01/2024,Marketing,Headquarters,Personnel,Actual,120551
+02/2024,Marketing,Headquarters,Personnel,Plan,120625
+02/2024,Marketing,Headquarters,Personnel,Actual,122451
+03/2024,Marketing,Headquarters,Personnel,Plan,120625
+03/2024,Marketing,Headquarters,Personnel,Actual,116818
+04/2024,Marketing,Headquarters,Personnel,Plan,120625
+04/2024,Marketing,Headquarters,Personnel,Actual,122478
+05/2024,Marketing,Headquarters,Personnel,Plan,120625
+05/2024,Marketing,Headquarters,Personnel,Actual,118712
+06/2024,Marketing,Headquarters,Personnel,Plan,120625
+06/2024,Marketing,Headquarters,Personnel,Actual,118704
+07/2024,Marketing,Headquarters,Personnel,Plan,120625
+07/2024,Marketing,Headquarters,Personnel,Actual,115230
+08/2024,Marketing,Headquarters,Personnel,Plan,120625
+08/2024,Marketing,Headquarters,Personnel,Actual,117304
+09/2024,Marketing,Headquarters,Personnel,Plan,120625
+09/2024,Marketing,Headquarters,Personnel,Actual,120954
+10/2024,Marketing,Headquarters,Personnel,Plan,120625
+10/2024,Marketing,Headquarters,Personnel,Actual,119152
+11/2024,Marketing,Headquarters,Personnel,Plan,120625
+11/2024,Marketing,Headquarters,Personnel,Actual,121666
+12/2024,Marketing,Headquarters,Personnel,Plan,120625
+12/2024,Marketing,Headquarters,Personnel,Actual,119811
+01/2025,Marketing,Headquarters,Personnel,Plan,125000
+01/2025,Marketing,Headquarters,Personnel,Actual,116782
+02/2025,Marketing,Headquarters,Personnel,Plan,125000
+02/2025,Marketing,Headquarters,Personnel,Actual,122301
+03/2025,MARKETING,Headquarters,Personnel,Plan,125000
+03/2025,Marketing,Headquarters,Personnel,Actual,119115
+04/2025,Marketing,Headquarters,Personnel,Plan,125000
+04/2025,Marketing,Headquarters,Personnel,Actual,120812
+05/2025,Marketing,Headquarters,Personnel,Plan,125000
+05/2025,MARKETING,Headquarters,Personnel,Actual,117334
+06/2025,Marketing,Headquarters,Personnel,Plan,125000
+06/2025,Marketing,Headquarters,Personnel,Actual,120298
+07/2025,Marketing,Headquarters,Personnel,Plan,125000
+07/2025,Marketing,Headquarters,Personnel,Actual,115942
+08/2025,Marketing,Headquarters,Personnel,Plan,125000
+08/2025,Marketing,Headquarters,Personnel,Actual,121774
+09/2025,Marketing,Headquarters,Personnel,Plan,125000
+09/2025,Marketing,Headquarters,Personnel,Actual,121481
+10/2025,Marketing,Headquarters,Personnel,Plan,125000
+10/2025,Marketing,Headquarters,Personnel,Actual,119888
+11/2025,Marketing,Headquarters,Personnel,Plan,125000
+11/2025,Marketing,Headquarters,Personnel,Actual,119951
+12/2025,Marketing,Headquarters,Personnel,Plan,125000
+12/2025,Marketing,Headquarters,Personnel,Actual,119571
+01/2024,Marketing,Headquarters,Advertising,Plan,289500
+01/2024,Marketing,Headquarters,Advertising,Actual,265193
+02/2024,Marketing,Headquarters,Advertising,Plan,289500
+02/2024,Marketing,Headquarters,Advertising,Actual,260360
+03/2024,Marketing,Headquarters,Advertising,Plan,289500
+03/2024,Marketing,Headquarters,Advertising,Actual,243564
+04/2024,Marketing,Headquarters,Advertising,Plan,289500
+04/2024,Marketing,Headquarters,Advertising,Actual,264089
+05/2024,Marketing,Headquarters,Advertising,Plan,289500
+05/2024,Marketing,Headquarters,Advertising,Actual,269958
+06/2024,Marketing,Headquarters,Advertising,Plan,289500
+06/2024,Marketing,Headquarters,Advertising,Actual,246154
+07/2024,Marketing,Headquarters,Advertising,Plan,289500
+07/2024,Marketing,Headquarters,Advertising,Actual,229014
+08/2024,Marketing,Headquarters,Advertising,Plan,289500
+08/2024,Marketing,Headquarters,Advertising,Actual,222816
+09/2024,Marketing,Headquarters,Advertising,Plan,289500
+09/2024,Marketing,Headquarters,Advertising,Actual,224257
+10/2024,Marketing,Headquarters,Advertising,Plan,289500
+10/2024,Marketing,Headquarters,Advertising,Actual,260084
+11/2024,Marketing,Headquarters,Advertising,Plan,289500
+11/2024,Marketing,Headquarters,Advertising,Actual,257931
+12/2024,Marketing,Headquarters,Advertising,Plan,289500
+12/2024,Marketing,Headquarters,Advertising,Actual,719243
+01/2025,Marketing,Headquarters,Advertising,Plan,300000
+01/2025,Marketing,Headquarters,Advertising,Actual,276767
+02/2025,Marketing,Headquarters,Advertising,Plan,300000
+02/2025,Marketing,Headquarters,Advertising,Actual,255427
+03/2025,Marketing,Headquarters,Advertising,Plan,300000
+03/2025,Marketing,Headquarters,Advertising,Actual,271182
+04/2025,Marketing,Headquarters,Advertising,Plan,300000
+04/2025,MARKETING,Headquarters,Advertising,Actual,265644
+05/2025,Marketing,Headquarters,Advertising,Plan,300000
+05/2025,Marketing,Headquarters,Advertising,Actual,234051
+06/2025,Marketing,Headquarters,Advertising,Plan,300000
+06/2025,Marketing,Headquarters,Advertising,Actual,261104
+07/2025,Marketing,Headquarters,Advertising,Plan,300000
+07/2025,Marketing,Headquarters,Advertising,Actual,277462
+08/2025,Marketing,Headquarters,Advertising,Plan,300000
+08/2025,Marketing,Headquarters,Advertising,Actual,259365
+09/2025,Marketing,Headquarters,Advertising,Plan,300000
+09/2025,Marketing,Headquarters,Advertising,Actual,238709
+10/2025,Marketing,Headquarters,Advertising,Plan,300000
+10/2025,Marketing,Headquarters,Advertising,Actual,276720
+11/2025,Marketing,Headquarters,Advertising,Plan,300000
+11/2025,Marketing,Headquarters,Advertising,Actual,280784
+12/2025,Marketing,Headquarters,Advertising,Plan,300000
+12/2025,Marketing,Headquarters,Advertising,Actual,724279
+01/2024,Marketing,Headquarters,External services,Plan,51467
+01/2024,Marketing,Headquarters,External services,Actual,44800
+02/2024,Marketing,Headquarters,External services,Plan,51467
+02/2024,Marketing,Headquarters,External services,Actual,43184
+03/2024,Marketing,Headquarters,External services,Plan,51467
+03/2024,MARKETING,Headquarters,External services,Actual,45303
+04/2024,Marketing,Headquarters,External services,Plan,51467
+04/2024,Marketing,Headquarters,External services,Actual,46261
+05/2024,Marketing,Headquarters,External services,Plan,51467
+05/2024,Marketing,Headquarters,External services,Actual,43583
+06/2024,Marketing,Headquarters,External services,Plan,51467
+06/2024,Marketing,Headquarters,External services,Actual,41041
+07/2024,Marketing,Headquarters,External services,Plan,51467
+07/2024,Marketing,Headquarters,External services,Actual,43554
+08/2024,Marketing,Headquarters,External services,Plan,51467
+08/2024,Marketing,Headquarters,External services,Actual,47125
+09/2024,Marketing,Headquarters,External services,Plan,51467
+09/2024,Marketing,Headquarters,External services,Actual,47284
+10/2024,Marketing,Headquarters,External services,Plan,51467
+10/2024,Marketing,Headquarters,External services,Actual,49040
+11/2024,Marketing,Headquarters,External services,Plan,51467
+11/2024,Marketing,Headquarters,External services,Actual,43215
+12/2024,Marketing,Headquarters,External services,Plan,51467
+12/2024,Marketing,Headquarters,External services,Actual,113762
+01/2025,Marketing,Headquarters,External services,Plan,53333
+01/2025,Marketing,Headquarters,External services,Actual,42518
+02/2025,Marketing,Headquarters,External services,Plan,53333
+02/2025,Marketing,Headquarters,External services,Actual,51446
+03/2025,MARKETING,Headquarters,External services,Plan,53333
+03/2025,Marketing,Headquarters,External services,Actual,45835
+04/2025,Marketing,Headquarters,External services,Plan,53333
+04/2025,Marketing,Headquarters,External services,Actual,47250
+05/2025,Marketing,Headquarters,External services,Plan,53333
+05/2025,Marketing,Headquarters,External services,Actual,49882
+06/2025,Marketing,Headquarters,External services,Plan,53333
+06/2025,Marketing,Headquarters,External services,Actual,43041
+07/2025,Marketing,Headquarters,External services,Plan,53333
+07/2025,Marketing,Headquarters,External services,Actual,44904
+08/2025,Marketing,Headquarters,External services,Plan,53333
+08/2025,Marketing,Headquarters,External services,Plan,53333
+08/2025,Marketing,Headquarters,External services,Actual,48571
+09/2025,Marketing,Headquarters,External services,Plan,53333
+09/2025,Marketing,Headquarters,External services,Actual,44264
+10/2025,Marketing,Headquarters,External services,Plan,53333
+10/2025,Marketing,Headquarters,External services,Actual,46215
+11/2025,Marketing,Headquarters,External services,Plan,53333
+11/2025,Marketing,Headquarters,External services,Actual,50786
+12/2025,Marketing,Headquarters,External services,Plan,53333
+12/2025,Marketing,Headquarters,External services,Actual,140854
+01/2024,IT,Headquarters,Personnel,Plan,152792
+01/2024,IT,Headquarters,Personnel,Actual,140201
+02/2024,IT,Headquarters,Personnel,Plan,152792
+02/2024,IT,Headquarters,Personnel,Actual,149218
+03/2024,IT,Headquarters,Personnel,Plan,152792
+03/2024,IT,Headquarters,Personnel,Actual,154670
+04/2024,IT,Headquarters,Personnel,Plan,152792
+04/2024,IT,Headquarters,Personnel,Actual,145690
+05/2024,IT,Headquarters,Personnel,Plan,152792
+05/2024,IT,Headquarters,Personnel,Actual,142248
+06/2024,IT,Headquarters,Personnel,Plan,152792
+06/2024,IT,Headquarters,Personnel,Actual,149410
+07/2024,IT,Headquarters,Personnel,Plan,152792
+07/2024,IT,Headquarters,Personnel,Actual,145383
+08/2024,IT,Headquarters,Personnel,Plan,152792
+08/2024,IT,Headquarters,Personnel,Actual,149098
+09/2024,IT,Headquarters,Personnel,Plan,152792
+09/2024,IT,Headquarters,Personnel,Actual,141010
+10/2024,IT,Headquarters,Personnel,Plan,152792
+10/2024,IT,Headquarters,Personnel,Actual,156038
+11/2024,IT,Headquarters,Personnel,Plan,152792
+11/2024,IT,Headquarters,Personnel,Actual,146614
+12/2024,IT,Headquarters,Personnel,Plan,152792
+12/2024,IT,Headquarters,Personnel,Actual,147428
+01/2025,IT,Headquarters,Personnel,Plan,158333
+01/2025,IT,Headquarters,Personnel,Actual,144477
+02/2025,IT,Headquarters,Personnel,Plan,158333
+02/2025,IT,Headquarters,Personnel,Actual,150762
+03/2025,IT,Headquarters,Personnel,Plan,158333
+03/2025,IT,Headquarters,Personnel,Actual,145883
+03/2025,IT,Headquarters,Personnel,Actual,145883
+04/2025,IT,Headquarters,Personnel,Plan,158333
+04/2025,IT,Headquarters,Personnel,Actual,148350
+05/2025,IT,Headquarters,Personnel,Plan,158333
+05/2025,IT,Headquarters,Personnel,Plan,158333
+05/2025,IT,Headquarters,Personnel,Actual,144282
+06/2025,IT,Headquarters,Personnel,Plan,158333
+06/2025,IT,Headquarters,Personnel,Actual,149288
+07/2025,IT,Headquarters,Personnel,Plan,158333
+07/2025,IT,Headquarters,Personnel,Actual,148062
+08/2025,IT,Headquarters,Personnel,Plan,158333
+08/2025,IT,Headquarters,Personnel,Actual,145532
+09/2025,IT,Headquarters,Personnel,Plan,158333
+09/2025,IT,Headquarters,Personnel,Actual,143602
+10/2025,IT,Headquarters,Personnel,Plan,158333
+10/2025,IT,Headquarters,Personnel,Actual,146297
+11/2025,IT,Headquarters,Personnel,Plan,158333
+11/2025,IT,Headquarters,Personnel,Actual,150140
+12/2025,IT,Headquarters,Personnel,Plan,158333
+12/2025,IT,Headquarters,Personnel,Actual,151655
+01/2024,IT,Headquarters,Software,Plan,120625
+01/2024,IT,Headquarters,Software,Actual,112996
+02/2024,IT,Headquarters,Software,Plan,120625
+02/2024,IT,Headquarters,Software,Actual,111519
+03/2024,IT,Headquarters,Software,Plan,120625
+03/2024,IT,Headquarters,Software,Actual,96718
+04/2024,IT,Headquarters,Software,Plan,120625
+04/2024,IT,Headquarters,Software,Actual,103264
+05/2024,IT,Headquarters,Software,Plan,120625
+05/2024,IT,Headquarters,Software,Actual,87834
+06/2024,IT,Headquarters,Software,Plan,120625
+06/2024,IT,Headquarters,Software,Actual,107263
+06/2024,IT,Headquarters,Software,Actual,107263
+07/2024,IT,Headquarters,Software,Plan,120625
+07/2024,IT,Headquarters,Software,Actual,101474
+08/2024,IT,Headquarters,Software,Plan,120625
+08/2024,IT,Headquarters,Software,Actual,122166
+09/2024,IT,Headquarters,Software,Plan,120625
+09/2024,IT,Headquarters,Software,Actual,109777
+10/2024,IT,Headquarters,Software,Plan,120625
+10/2024,IT,Headquarters,Software,Actual,101599
+11/2024,IT,Headquarters,Software,Plan,120625
+11/2024,IT,Headquarters,Software,Actual,89732
+12/2024,IT,Headquarters,Software,Plan,120625
+12/2024,IT,Headquarters,Software,Actual,292171
+01/2025,IT,Headquarters,Software,Plan,125000
+01/2025,IT,Headquarters,Software,Actual,128374
+02/2025,IT,Headquarters,Software,Plan,125000
+02/2025,IT,Headquarters,Software,Actual,112278
+03/2025,IT,Headquarters,Software,Plan,125000
+03/2025,IT,Headquarters,Software,Actual,111738
+04/2025,IT,Headquarters,Software,Plan,125000
+04/2025,IT,Headquarters,Software,Actual,119311
+05/2025,IT,Headquarters,Software,Plan,125000
+05/2025,IT,Headquarters,Software,Actual,108796
+06/2025,IT,Headquarters,Software,Plan,125000
+06/2025,IT,Headquarters,Software,Actual,109330
+07/2025,IT,Headquarters,Software,Plan,125000
+07/2025,IT,Headquarters,Software,Actual,118874
+08/2025,IT,Headquarters,Software,Plan,125000
+08/2025,IT,Headquarters,Software,Actual,124653
+09/2025,IT,Headquarters,Software,Plan,125000
+09/2025,IT,Headquarters,Software,Actual,110064
+10/2025,IT,Headquarters,Software,Plan,125000
+10/2025,IT,Headquarters,Software,Actual,98720
+11/2025,IT,Headquarters,Software,Plan,125000
+11/2025,IT,Headquarters,Software,Actual,106152
+12/2025,IT,Headquarters,Software,Plan,125000
+12/2025,IT,Headquarters,Software,Plan,125000
+12/2025,IT,Headquarters,Software,Actual,308788
+01/2024,IT,Headquarters,External services,Plan,72375
+01/2024,IT,Headquarters,External services,Actual,65433
+02/2024,IT,Headquarters,External services,Plan,72375
+02/2024,IT,Headquarters,External services,Actual,57890
+03/2024,IT,Headquarters,External services,Plan,72375
+03/2024,IT,Headquarters,External services,Plan,72375
+03/2024,IT,Headquarters,External services,Actual,57165
+04/2024,IT,Headquarters,External services,Plan,72375
+04/2024,IT,Headquarters,External services,Actual,56393
+05/2024,IT,Headquarters,External services,Plan,72375
+05/2024,IT,Headquarters,External services,Actual,57774
+06/2024,IT,Headquarters,External services,Plan,72375
+06/2024,IT,Headquarters,External services,Actual,59958
+07/2024,IT,Headquarters,External services,Plan,72375
+07/2024,IT,Headquarters,External services,Actual,61842
+08/2024,IT,Headquarters,External services,Plan,72375
+08/2024,IT,Headquarters,External services,Actual,64863
+09/2024,IT,Headquarters,External services,Plan,72375
+09/2024,IT,Headquarters,External services,Actual,65203
+10/2024,IT,Headquarters,External services,Plan,72375
+10/2024,IT,Headquarters,External services,Actual,54086
+11/2024,IT,Headquarters,External services,Plan,72375
+11/2024,IT,Headquarters,External services,Actual,60609
+12/2024,IT,Headquarters,External services,Plan,72375
+12/2024,IT,Headquarters,External services,Actual,232748
+01/2025,IT,Headquarters,External services,Plan,75000
+01/2025,IT,Headquarters,External services,Actual,69095
+02/2025,IT,Headquarters,External services,Plan,75000
+02/2025,IT,Headquarters,External services,Actual,62038
+03/2025,IT,Headquarters,External services,Plan,75000
+03/2025,IT,Headquarters,External services,Actual,69684
+04/2025,IT,Headquarters,External services,Plan,75000
+04/2025,IT,Headquarters,External services,Actual,62051
+05/2025,IT,Headquarters,External services,Plan,75000
+05/2025,IT,Headquarters,External services,Actual,62865
+06/2025,IT,Headquarters,External services,Plan,75000
+06/2025,IT,Headquarters,External services,Actual,67936
+07/2025,IT,Headquarters,External services,Plan,75000
+07/2025,IT,Headquarters,External services,Actual,65865
+08/2025,IT,Headquarters,External services,Plan,75000
+08/2025,IT,Headquarters,External services,Actual,63306
+09/2025,IT,Headquarters,External services,Plan,75000
+09/2025,IT,Headquarters,External services,Actual,66608
+10/2025,IT,Headquarters,External services,Plan,75000
+10/2025,IT,Headquarters,External services,Actual,63760
+11/2025,IT,Headquarters,External services,Plan,75000
+11/2025,IT,Headquarters,External services,Actual,62155
+12/2025,IT,Headquarters,External services,Plan,75000
+12/2025,IT,Headquarters,External services,Actual,283251
+01/2024,Research,Headquarters,Personnel,Plan,193000
+01/2024,Research,Headquarters,Personnel,Actual,191506
+02/2024,Research,Headquarters,Personnel,Plan,193000
+02/2024,Research,Headquarters,Personnel,Actual,196087
+03/2024,Research,Headquarters,Personnel,Plan,193000
+03/2024,Research,Headquarters,Personnel,Actual,193409
+04/2024,Research,Headquarters,Personnel,Plan,193000
+04/2024,Research,Headquarters,Personnel,Actual,193789
+05/2024,Research,Headquarters,Personnel,Plan,193000
+05/2024,Research,Headquarters,Personnel,Actual,181503
+06/2024,Research,Headquarters,Personnel,Plan,193000
+06/2024,Research,Headquarters,Personnel,Actual,191178
+07/2024,Research,Headquarters,Personnel,Plan,193000
+07/2024,Research,Headquarters,Personnel,Actual,193148
+08/2024,RESEARCH,Headquarters,Personnel,Plan,193000
+08/2024,Research,Headquarters,Personnel,Actual,179917
+09/2024,Research,Headquarters,Personnel,Plan,193000
+09/2024,Research,Headquarters,Personnel,Actual,192810
+10/2024,Research,Headquarters,Personnel,Plan,193000
+10/2024,Research,Headquarters,Personnel,Plan,193000
+10/2024,Research,Headquarters,Personnel,Actual,194596
+11/2024,Research,Headquarters,Personnel,Plan,193000
+11/2024,Research,Headquarters,Personnel,Actual,190744
+12/2024,Research,Headquarters,Personnel,Plan,193000
+12/2024,Research,Headquarters,Personnel,Actual,191001
+01/2025,Research,Headquarters,Personnel,Plan,200000
+01/2025,Research,Headquarters,Personnel,Actual,193665
+02/2025,Research,Headquarters,Personnel,Plan,200000
+02/2025,Research,Headquarters,Personnel,Actual,204272
+03/2025,Research,Headquarters,Personnel,Plan,200000
+03/2025,Research,Headquarters,Personnel,Actual,196786
+04/2025,Research,Headquarters,Personnel,Plan,200000
+04/2025,Research,Headquarters,Personnel,Actual,191327
+05/2025,Research,Headquarters,Personnel,Plan,200000
+05/2025,Research,Headquarters,Personnel,Actual,187202
+06/2025,Research,Headquarters,Personnel,Plan,200000
+06/2025,Research,Headquarters,Personnel,Actual,195637
+07/2025,Research,Headquarters,Personnel,Plan,200000
+07/2025,Research,Headquarters,Personnel,Actual,188859
+08/2025,Research,Headquarters,Personnel,Plan,200000
+08/2025,Research,Headquarters,Personnel,Actual,193658
+09/2025,Research,Headquarters,Personnel,Plan,200000
+09/2025,Research,Headquarters,Personnel,Actual,186949
+10/2025,Research,Headquarters,Personnel,Plan,200000
+10/2025,Research,Headquarters,Personnel,Actual,196330
+11/2025,Research,Headquarters,Personnel,Plan,200000
+11/2025,Research,Headquarters,Personnel,Actual,189200
+12/2025,Research,Headquarters,Personnel,Plan,200000
+12/2025,Research,Headquarters,Personnel,Actual,191893
+01/2024,Research,Headquarters,External services,Plan,56292
+01/2024,Research,Headquarters,External services,Actual,44920
+02/2024,Research,Headquarters,External services,Plan,56292
+02/2024,Research,Headquarters,External services,Actual,46114
+03/2024,Research,Headquarters,External services,Plan,56292
+03/2024,Research,Headquarters,External services,Actual,45752
+04/2024,Research,Headquarters,External services,Plan,56292
+04/2024,Research,Headquarters,External services,Actual,52381
+05/2024,Research,Headquarters,External services,Plan,56292
+05/2024,Research,Headquarters,External services,Actual,51525
+06/2024,Research,Headquarters,External services,Plan,56292
+06/2024,Research,Headquarters,External services,Actual,47078
+07/2024,Research,Headquarters,External services,Plan,56292
+07/2024,Research,Headquarters,External services,Actual,52816
+08/2024,Research,Headquarters,External services,Plan,56292
+08/2024,Research,Headquarters,External services,Actual,54024
+09/2024,Research,Headquarters,External services,Plan,56292
+09/2024,Research,Headquarters,External services,Actual,47566
+10/2024,Research,Headquarters,External services,Plan,56292
+10/2024,Research,Headquarters,External services,Actual,46362
+11/2024,Research,Headquarters,External services,Plan,56292
+11/2024,Research,Headquarters,External services,Actual,46152
+12/2024,Research,Headquarters,External services,Plan,56292
+12/2024,Research,Headquarters,External services,Actual,112577
+01/2025,Research,Headquarters,External services,Plan,58333
+01/2025,Research,Headquarters,External services,Actual,52086
+02/2025,Research,Headquarters,External services,Plan,58333
+02/2025,Research,Headquarters,External services,Actual,54491
+03/2025,Research,Headquarters,External services,Plan,58333
+03/2025,Research,Headquarters,External services,Actual,45825
+04/2025,Research,Headquarters,External services,Plan,58333
+04/2025,Research,Headquarters,External services,Actual,52422
+05/2025,Research,Headquarters,External services,Plan,58333
+05/2025,Research,Headquarters,External services,Actual,51681
+05/2025,Research,Headquarters,External services,Actual,51681
+06/2025,Research,Headquarters,External services,Plan,58333
+06/2025,Research,Headquarters,External services,Actual,52187
+07/2025,Research,Headquarters,External services,Plan,58333
+07/2025,Research,Headquarters,External services,Actual,50084
+08/2025,Research,Headquarters,External services,Plan,58333
+08/2025,Research,Headquarters,External services,Actual,49307
+09/2025,Research,Headquarters,External services,Plan,58333
+09/2025,Research,Headquarters,External services,Actual,43431
+10/2025,Research,Headquarters,External services,Plan,58333
+10/2025,Research,Headquarters,External services,Actual,45619
+11/2025,Research,Headquarters,External services,Plan,58333
+11/2025,Research,Headquarters,External services,Actual,52003
+12/2025,Research,Headquarters,External services,Plan,58333
+12/2025,Research,Headquarters,External services,Actual,136696
+01/2024,Finance and HR,Headquarters,Personnel,Plan,184958
+01/2024,Finance and HR,Headquarters,Personnel,Actual,179792
+02/2024,Finance and HR,Headquarters,Personnel,Plan,184958
+02/2024,Finance and HR,Headquarters,Personnel,Actual,187343
+03/2024,FINANCE AND HR,Headquarters,Personnel,Plan,184958
+03/2024,Finance and HR,Headquarters,Personnel,Actual,182390
+04/2024,Finance and HR,Headquarters,Personnel,Plan,184958
+04/2024,Finance and HR,Headquarters,Personnel,Actual,186416
+05/2024,Finance and HR,Headquarters,Personnel,Plan,184958
+05/2024,Finance and HR,Headquarters,Personnel,Actual,192154
+06/2024,Finance and HR,Headquarters,Personnel,Plan,184958
+06/2024,Finance and HR,Headquarters,Personnel,Actual,191206
+07/2024,Finance and HR,Headquarters,Personnel,Plan,184958
+07/2024,Finance and HR,Headquarters,Personnel,Actual,176930
+08/2024,Finance and HR,Headquarters,Personnel,Plan,184958
+08/2024,Finance and HR,Headquarters,Personnel,Actual,188089
+09/2024,Finance and HR,Headquarters,Personnel,Plan,184958
+09/2024,Finance and HR,Headquarters,Personnel,Actual,183494
+10/2024,Finance and HR,Headquarters,Personnel,Plan,184958
+10/2024,Finance and HR,Headquarters,Personnel,Actual,170120
+11/2024,Finance and HR,Headquarters,Personnel,Plan,184958
+11/2024,Finance and HR,Headquarters,Personnel,Actual,184377
+12/2024,Finance and HR,Headquarters,Personnel,Plan,184958
+12/2024,Finance and HR,Headquarters,Personnel,Actual,176487
+01/2025,Finance and HR,Headquarters,Personnel,Plan,191667
+01/2025,Finance and HR,Headquarters,Personnel,Actual,184957
+02/2025,Finance and HR,Headquarters,Personnel,Plan,191667
+02/2025,Finance and HR,Headquarters,Personnel,Actual,182024
+03/2025,Finance and HR,Headquarters,Personnel,Plan,191667
+03/2025,Finance and HR,Headquarters,Personnel,Actual,193029
+04/2025,Finance and HR,Headquarters,Personnel,Plan,191667
+04/2025,Finance and HR,Headquarters,Personnel,Actual,192097
+05/2025,Finance and HR,Headquarters,Personnel,Plan,191667
+05/2025,Finance and HR,Headquarters,Personnel,Actual,185077
+06/2025,Finance and HR,Headquarters,Personnel,Plan,191667
+06/2025,Finance and HR,Headquarters,Personnel,Actual,187547
+07/2025,Finance and HR,Headquarters,Personnel,Plan,191667
+07/2025,Finance and HR,Headquarters,Personnel,Actual,190619
+08/2025,Finance and HR,Headquarters,Personnel,Plan,191667
+08/2025,Finance and HR,Headquarters,Personnel,Actual,188474
+09/2025,Finance and HR,Headquarters,Personnel,Plan,191667
+09/2025,Finance and HR,Headquarters,Personnel,Actual,190983
+10/2025,Finance and HR,Headquarters,Personnel,Plan,191667
+10/2025,Finance and HR,Headquarters,Personnel,Actual,187922
+11/2025,Finance and HR,Headquarters,Personnel,Plan,191667
+11/2025,Finance and HR,Headquarters,Personnel,Actual,192322
+12/2025,Finance and HR,Headquarters,Personnel,Plan,191667
+12/2025,Finance and HR,Headquarters,Personnel,Actual,183616
+01/2024,Finance and HR,Headquarters,External services,Plan,49858
+01/2024,Finance and HR,Headquarters,External services,Actual,46804
+02/2024,Finance and HR,Headquarters,External services,Plan,49858
+02/2024,Finance and HR,Headquarters,External services,Actual,39873
+03/2024,Finance and HR,Headquarters,External services,Plan,49858
+03/2024,Finance and HR,Headquarters,External services,Actual,37893
+04/2024,Finance and HR,Headquarters,External services,Plan,49858
+04/2024,Finance and HR,Headquarters,External services,Actual,38908
+05/2024,Finance and HR,Headquarters,External services,Plan,49858
+05/2024,Finance and HR,Headquarters,External services,Actual,41265
+06/2024,Finance and HR,Headquarters,External services,Plan,49858
+06/2024,Finance and HR,Headquarters,External services,Actual,41450
+07/2024,Finance and HR,Headquarters,External services,Plan,49858
+07/2024,Finance and HR,Headquarters,External services,Actual,40381
+08/2024,Finance and HR,Headquarters,External services,Plan,49858
+08/2024,Finance and HR,Headquarters,External services,Actual,42314
+09/2024,Finance and HR,Headquarters,External services,Plan,49858
+09/2024,Finance and HR,Headquarters,External services,Actual,37907
+10/2024,Finance and HR,Headquarters,External services,Plan,49858
+10/2024,Finance and HR,Headquarters,External services,Actual,39252
+11/2024,Finance and HR,Headquarters,External services,Plan,49858
+11/2024,FINANCE AND HR,Headquarters,External services,Actual,44023
+12/2024,Finance and HR,Headquarters,External services,Plan,49858
+12/2024,Finance and HR,Headquarters,External services,Actual,136392
+01/2025,Finance and HR,Headquarters,External services,Plan,51667
+01/2025,Finance and HR,Headquarters,External services,Actual,42751
+02/2025,Finance and HR,Headquarters,External services,Plan,51667
+02/2025,Finance and HR,Headquarters,External services,Actual,41751
+03/2025,Finance and HR,Headquarters,External services,Plan,51667
+03/2025,Finance and HR,Headquarters,External services,Actual,43446
+04/2025,Finance and HR,Headquarters,External services,Plan,51667
+04/2025,Finance and HR,Headquarters,External services,Actual,43734
+05/2025,Finance and HR,Headquarters,External services,Plan,51667
+05/2025,Finance and HR,Headquarters,External services,Actual,41239
+06/2025,Finance and HR,Headquarters,External services,Plan,51667
+06/2025,Finance and HR,Headquarters,External services,Actual,39055
+07/2025,Finance and HR,Headquarters,External services,Plan,51667
+07/2025,Finance and HR,Headquarters,External services,Actual,40573
+08/2025,Finance and HR,Headquarters,External services,Plan,51667
+08/2025,Finance and HR,Headquarters,External services,Actual,39898
+09/2025,Finance and HR,Headquarters,External services,Plan,51667
+09/2025,Finance and HR,Headquarters,External services,Actual,47005
+10/2025,Finance and HR,Headquarters,External services,Plan,51667
+10/2025,Finance and HR,Headquarters,External services,Actual,36120
+11/2025,Finance and HR,Headquarters,External services,Plan,51667
+11/2025,Finance and HR,Headquarters,External services,Actual,40924
+12/2025,Finance and HR,Headquarters,External services,Plan,51667
+12/2025,Finance and HR,Headquarters,External services,Actual,168615
+01/2024,Finance and HR,Headquarters,Travel,Plan,11258
+01/2024,Finance and HR,Headquarters,Travel,Actual,9394
+02/2024,Finance and HR,Headquarters,Travel,Plan,11258
+02/2024,Finance and HR,Headquarters,Travel,Actual,8614
+03/2024,Finance and HR,Headquarters,Travel,Plan,11258
+03/2024,Finance and HR,Headquarters,Travel,Actual,10573
+04/2024,Finance and HR,Headquarters,Travel,Plan,11258
+04/2024,Finance and HR,Headquarters,Travel,Actual,9486
+05/2024,Finance and HR,Headquarters,Travel,Plan,11258
+05/2024,Finance and HR,Headquarters,Travel,Actual,11615
+06/2024,Finance and HR,Headquarters,Travel,Plan,11258
+06/2024,Finance and HR,Headquarters,Travel,Actual,9164
+07/2024,Finance and HR,Headquarters,Travel,Plan,11258
+07/2024,Finance and HR,Headquarters,Travel,Actual,8624
+08/2024,Finance and HR,Headquarters,Travel,Plan,11258
+08/2024,Finance and HR,Headquarters,Travel,Actual,10477
+09/2024,Finance and HR,Headquarters,Travel,Plan,11258
+09/2024,Finance and HR,Headquarters,Travel,Actual,9408
+10/2024,Finance and HR,Headquarters,Travel,Plan,11258
+10/2024,Finance and HR,Headquarters,Travel,Actual,9010
+11/2024,Finance and HR,Headquarters,Travel,Plan,11258
+11/2024,Finance and HR,Headquarters,Travel,Actual,9880
+12/2024,Finance and HR,Headquarters,Travel,Plan,11258
+12/2024,Finance and HR,Headquarters,Travel,Actual,24016
+01/2025,Finance and HR,Headquarters,Travel,Plan,11667
+01/2025,Finance and HR,Headquarters,Travel,Actual,9747
+02/2025,Finance and HR,Headquarters,Travel,Plan,11667
+02/2025,Finance and HR,Headquarters,Travel,Actual,8986
+03/2025,Finance and HR,Headquarters,Travel,Plan,11667
+03/2025,Finance and HR,Headquarters,Travel,Actual,9526
+04/2025,Finance and HR,Headquarters,Travel,Plan,11667
+04/2025,Finance and HR,Headquarters,Travel,Actual,9851
+05/2025,Finance and HR,Headquarters,Travel,Plan,11667
+05/2025,Finance and HR,Headquarters,Travel,Actual,9849
+06/2025,Finance and HR,Headquarters,Travel,Plan,11667
+06/2025,Finance and HR,Headquarters,Travel,Actual,10636
+07/2025,Finance and HR,Headquarters,Travel,Plan,11667
+07/2025,Finance and HR,Headquarters,Travel,Actual,10250
+08/2025,Finance and HR,Headquarters,Travel,Plan,11667
+08/2025,Finance and HR,Headquarters,Travel,Actual,9703
+09/2025,FINANCE AND HR,Headquarters,Travel,Plan,11667
+09/2025,Finance and HR,Headquarters,Travel,Actual,8756
+10/2025,Finance and HR,Headquarters,Travel,Plan,11667
+10/2025,Finance and HR,Headquarters,Travel,Actual,9779
+11/2025,Finance and HR,Headquarters,Travel,Plan,11667
+11/2025,Finance and HR,Headquarters,Travel,Actual,9156
+12/2025,Finance and HR,Headquarters,Travel,Plan,11667
+12/2025,Finance and HR,Headquarters,Travel,Actual,23894

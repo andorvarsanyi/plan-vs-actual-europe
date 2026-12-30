@@ -1,0 +1,4 @@
+expression DataFolder = "C:\projects\plan-vs-actual-europe\data\model" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 3504af1e-f811-5506-9ffb-7d54ed5521db
+
+	annotation PBI_ResultType = Text

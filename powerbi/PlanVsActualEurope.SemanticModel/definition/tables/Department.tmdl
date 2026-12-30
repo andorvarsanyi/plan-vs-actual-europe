@@ -1,0 +1,22 @@
+table Department
+	lineageTag: d94ef617-288e-5f9f-84ec-1881a6c4d426
+
+	column Department
+		dataType: string
+		lineageTag: 5c70e327-9320-5bc6-b939-b4b424891e83
+		summarizeBy: none
+		sourceColumn: Department
+
+		annotation SummarizationSetBy = User
+
+	partition Department = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "\department.parquet")),
+				    Typed = Table.TransformColumnTypes(Source, {{"Department", type text}})
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

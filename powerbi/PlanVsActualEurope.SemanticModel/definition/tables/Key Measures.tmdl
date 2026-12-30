@@ -1,0 +1,739 @@
+table 'Key Measures'
+	lineageTag: d3003c86-c26c-53c8-8171-ebc19707a1cc
+
+	measure 'Revenue m' = CALCULATE ( SUM ( Sales[Revenue] ), Sales[Scenario] = "Actual" ) / 1000000
+		formatString: #,0.0
+		displayFolder: 1 Profit
+		lineageTag: d68ef701-1d1f-5398-bf23-29f9ae0ceb80
+
+	measure 'Cost of Goods m' = CALCULATE ( SUM ( Sales[Cost of Goods] ), Sales[Scenario] = "Actual" ) / 1000000
+		formatString: #,0.0
+		displayFolder: 1 Profit
+		lineageTag: 62c35440-085b-5be2-b30e-88161c1b077f
+
+	measure 'Gross Profit m' = [Revenue m] - [Cost of Goods m]
+		formatString: #,0.0
+		displayFolder: 1 Profit
+		lineageTag: 25e2f5bc-d7b4-578b-8016-e3fda855662d
+
+	measure 'Running Costs m' = CALCULATE ( SUM ( Costs[Amount] ), Costs[Scenario] = "Actual" ) / 1000000
+		formatString: #,0.0
+		displayFolder: 1 Profit
+		lineageTag: fc46c98d-2573-5f2e-862a-731a2e49b232
+
+	measure 'Operating Profit m' = [Gross Profit m] - [Running Costs m]
+		formatString: #,0.0
+		displayFolder: 1 Profit
+		lineageTag: 36b945be-1bff-54ac-a79c-c05fb385ada9
+
+	measure 'Gross Margin %' = DIVIDE ( [Gross Profit m], [Revenue m] )
+		formatString: 0.0%
+		displayFolder: 1 Profit
+		lineageTag: 07348022-c283-518a-93e1-7ffe3a15c99e
+
+	measure 'Revenue m Plan' = CALCULATE ( SUM ( Sales[Revenue] ), Sales[Scenario] = "Plan" ) / 1000000
+		formatString: #,0.0
+		displayFolder: 1 Profit
+		lineageTag: d85ed65d-4ef6-58be-a01f-b6670469395c
+
+	measure 'Cost of Goods m Plan' = CALCULATE ( SUM ( Sales[Cost of Goods] ), Sales[Scenario] = "Plan" ) / 1000000
+		formatString: #,0.0
+		displayFolder: 1 Profit
+		lineageTag: 3c858283-98c1-57ac-bdf7-e5bf3cf47d99
+
+	measure 'Gross Profit m Plan' = [Revenue m Plan] - [Cost of Goods m Plan]
+		formatString: #,0.0
+		displayFolder: 1 Profit
+		lineageTag: 08aa886e-48db-50e3-b0d1-79567fe564f5
+
+	measure 'Running Costs m Plan' = CALCULATE ( SUM ( Costs[Amount] ), Costs[Scenario] = "Plan" ) / 1000000
+		formatString: #,0.0
+		displayFolder: 1 Profit
+		lineageTag: ef519bc2-78e3-5649-b1fe-3c5d6b45962b
+
+	measure 'Operating Profit m Plan' = [Gross Profit m Plan] - [Running Costs m Plan]
+		formatString: #,0.0
+		displayFolder: 1 Profit
+		lineageTag: d9ac23f1-ed72-5d02-ae44-c8540fb40369
+
+	measure 'Gross Margin % Plan' = DIVIDE ( [Gross Profit m Plan], [Revenue m Plan] )
+		formatString: 0.0%
+		displayFolder: 1 Profit
+		lineageTag: 66f13b44-25f7-5505-9ad6-667357e68d53
+
+	measure 'Revenue m Gap' = [Revenue m] - [Revenue m Plan]
+		formatString: +#,0.0;−#,0.0;0.0
+		displayFolder: 1 Profit
+		lineageTag: 3cb4e4c6-cd88-5103-b351-99276d255a1d
+
+	measure 'Revenue m Gap %' = DIVIDE ( [Revenue m Gap], [Revenue m Plan] )
+		formatString: ▲ 0.0%;▼ 0.0%;0.0%
+		displayFolder: 1 Profit
+		lineageTag: eea4c36f-c896-518e-8815-d32147f2c734
+
+	measure 'Gross Profit m Gap' = [Gross Profit m] - [Gross Profit m Plan]
+		formatString: +#,0.0;−#,0.0;0.0
+		displayFolder: 1 Profit
+		lineageTag: 189a6aea-86cc-5175-a51b-7b98ea86ee12
+
+	measure 'Gross Profit m Gap %' = DIVIDE ( [Gross Profit m Gap], [Gross Profit m Plan] )
+		formatString: ▲ 0.0%;▼ 0.0%;0.0%
+		displayFolder: 1 Profit
+		lineageTag: d00cfce2-2969-5e12-be59-82a24f41d090
+
+	measure 'Running Costs m Gap' = [Running Costs m] - [Running Costs m Plan]
+		formatString: +#,0.0;−#,0.0;0.0
+		displayFolder: 1 Profit
+		lineageTag: 5bc460bd-9f88-5a0d-96b6-26cc73882f0b
+
+	measure 'Running Costs m Gap %' = DIVIDE ( [Running Costs m Gap], [Running Costs m Plan] )
+		formatString: ▲ 0.0%;▼ 0.0%;0.0%
+		displayFolder: 1 Profit
+		lineageTag: bf624bbe-0e5e-5443-bf58-d3bdbbd15add
+
+	measure 'Operating Profit m Gap' = [Operating Profit m] - [Operating Profit m Plan]
+		formatString: +#,0.0;−#,0.0;0.0
+		displayFolder: 1 Profit
+		lineageTag: 3cebd6b6-69b8-5917-bb10-e17ea3e19abc
+
+	measure 'Operating Profit m Gap %' = DIVIDE ( [Operating Profit m Gap], [Operating Profit m Plan] )
+		formatString: ▲ 0.0%;▼ 0.0%;0.0%
+		displayFolder: 1 Profit
+		lineageTag: 12845e0f-3c41-5e03-8712-69ef417e0f70
+
+	measure 'Volume k' = SUM ( Bridge[Volume] ) / 1000
+		formatString: +#,0;−#,0;0
+		displayFolder: 2 Bridge
+		lineageTag: 4fffa4d9-b10b-5022-9b62-8cd9c76108c1
+
+	measure 'Mix k' = SUM ( Bridge[Mix] ) / 1000
+		formatString: +#,0;−#,0;0
+		displayFolder: 2 Bridge
+		lineageTag: 77f5ecc4-0ada-56db-a3b1-c374a3f49ce2
+
+	measure 'Price k' = SUM ( Bridge[Price] ) / 1000
+		formatString: +#,0;−#,0;0
+		displayFolder: 2 Bridge
+		lineageTag: a275e76d-1cd3-5ab8-b299-275173d5fe1c
+
+	measure 'Currency k' = SUM ( Bridge[Currency Effect] ) / 1000
+		formatString: +#,0;−#,0;0
+		displayFolder: 2 Bridge
+		lineageTag: 079a39eb-79d1-5f57-894b-19c65ab23c5f
+
+	measure 'Unit Cost k' = SUM ( Bridge[Unit Cost] ) / 1000
+		formatString: +#,0;−#,0;0
+		displayFolder: 2 Bridge
+		lineageTag: 0679ba69-c149-5eef-8f50-7b76e69cdfe3
+
+	measure 'Quantity k' = [Volume k] + [Mix k]
+		formatString: +#,0;−#,0;0
+		displayFolder: 2 Bridge
+		lineageTag: ca2cca02-bb4c-5173-8505-fbe6dbb29f18
+
+	measure 'Gross Profit Gap k' = 1000 * [Gross Profit m Gap]
+		formatString: +#,0;−#,0;0
+		displayFolder: 2 Bridge
+		lineageTag: 151df19c-390c-53b6-94e6-9b36a27a56de
+
+	measure 'Step Amount' =
+			SWITCH (
+			    SELECTEDVALUE ( Step[Step] ),
+			    "Plan", [Operating Profit m Plan],
+			    "Volume", [Volume k] / 1000,
+			    "Mix", [Mix k] / 1000,
+			    "Prices", [Price k] / 1000,
+			    "Currencies", [Currency k] / 1000,
+			    "Unit costs", [Unit Cost k] / 1000,
+			    "Running costs", [Running Costs m Plan] - [Running Costs m],
+			    [Operating Profit m]
+			)
+		formatString: 0.0;−0.0;0.0
+		displayFolder: 2 Bridge
+		lineageTag: bb76b7d5-a097-5377-9fc5-9e53315f0e53
+
+	measure 'Selected Metric' =
+			SWITCH (
+			    SELECTEDVALUE ( Metric[Metric], "Gross profit" ),
+			    "Revenue", [Revenue m],
+			    "Gross profit", [Gross Profit m],
+			    "Gross margin", [Gross Margin %],
+			    "Running costs", [Running Costs m],
+			    "Operating profit", [Operating Profit m]
+			)
+		displayFolder: 3 Selected figure
+		lineageTag: 224d20ab-c8d0-5550-a5e4-ede1b3c24121
+
+		formatStringDefinition = IF ( SELECTEDVALUE ( Metric[Metric], "Gross profit" ) = "Gross margin", "0.0%", "#,0.0;−#,0.0;0.0" )
+
+	measure 'Selected Metric Plan' =
+			SWITCH (
+			    SELECTEDVALUE ( Metric[Metric], "Gross profit" ),
+			    "Revenue", [Revenue m Plan],
+			    "Gross profit", [Gross Profit m Plan],
+			    "Gross margin", [Gross Margin % Plan],
+			    "Running costs", [Running Costs m Plan],
+			    "Operating profit", [Operating Profit m Plan]
+			)
+		displayFolder: 3 Selected figure
+		lineageTag: 6e62747c-1b4d-507a-a2a2-ca43d0cd73fc
+
+		formatStringDefinition = IF ( SELECTEDVALUE ( Metric[Metric], "Gross profit" ) = "Gross margin", "0.0%", "#,0.0;−#,0.0;0.0" )
+
+	measure 'Selected Good' = IF ( ( [Selected Metric] - [Selected Metric Plan] ) * IF ( SELECTEDVALUE ( Metric[Metric], "Gross profit" ) = "Running costs", -1, 1 ) >= 0, [Selected Metric] )
+		displayFolder: 3 Selected figure
+		lineageTag: 4df1eb80-6911-539b-90a0-3c769f61079f
+
+		formatStringDefinition = IF ( SELECTEDVALUE ( Metric[Metric], "Gross profit" ) = "Gross margin", "0.0%", "#,0.0;−#,0.0;0.0" )
+
+	measure 'Selected Bad' = IF ( NOT ( ( [Selected Metric] - [Selected Metric Plan] ) * IF ( SELECTEDVALUE ( Metric[Metric], "Gross profit" ) = "Running costs", -1, 1 ) >= 0 ), [Selected Metric] )
+		displayFolder: 3 Selected figure
+		lineageTag: 209924cf-6e93-5499-9cf9-d8857efbefc6
+
+		formatStringDefinition = IF ( SELECTEDVALUE ( Metric[Metric], "Gross profit" ) = "Gross margin", "0.0%", "#,0.0;−#,0.0;0.0" )
+
+	measure 'Month Title' = SELECTEDVALUE ( Metric[Metric], "Gross profit" ) & " by month"
+		displayFolder: 3 Selected figure
+		lineageTag: 05755235-b001-5b03-a4fd-d7bfdaf22174
+
+	measure 'Map Gap' =
+			VAR _S = SELECTEDVALUE ( Metric[Metric], "Gross profit" )
+			RETURN
+			    SWITCH ( _S, "Revenue", [Revenue m Gap %], "Gross margin", [Gross Margin %] - [Gross Margin % Plan], [Gross Profit m Gap %] )
+		formatString: +0.0%;−0.0%;0.0%
+		displayFolder: 3 Selected figure
+		lineageTag: 65f2144d-de90-5cf2-b438-da4fb542af57
+
+	measure 'Map Title' =
+			VAR _S = SELECTEDVALUE ( Metric[Metric], "Gross profit" )
+			RETURN
+			    SWITCH ( _S, "Revenue", "Revenue against plan", "Gross margin", "Gross margin against plan", "Gross profit against plan" ) & " by country"
+		displayFolder: 3 Selected figure
+		lineageTag: e57ee54d-723d-5ed1-9bcc-7e7dd2734d04
+
+	measure 'Map Colour' =
+			VAR _All = ADDCOLUMNS ( ALLSELECTED ( Country[Country] ), "@v", [Map Gap] )
+			VAR _M = MAX ( MAXX ( _All, ABS ( [@v] ) ), 0.0001 )
+			VAR _V = [Map Gap]
+			VAR _T = ABS ( _V ) / _M
+			RETURN
+			    IF ( _V >= 0, "rgb(" & FORMAT ( 227 + -212 * _T, "0" ) & "," & FORMAT ( 246 + -103 * _T, "0" ) & "," & FORMAT ( 241 + -113 * _T, "0" ) & ")", "rgb(" & FORMAT ( 252 + -52 * _T, "0" ) & "," & FORMAT ( 227 + -197 * _T, "0" ) & "," & FORMAT ( 230 + -172 * _T, "0" ) & ")" )
+		displayFolder: 3 Selected figure
+		lineageTag: a34aaf92-7680-54b7-95fd-b502b5f662b4
+
+	measure 'Card Revenue' =
+			VAR _V = [Revenue m]
+			VAR _L = [Revenue m Plan]
+			VAR _Sel = SELECTEDVALUE ( Metric[Metric], "Gross profit" ) = "Revenue"
+			VAR _On = IF ( _Sel, "1", "0" )
+			VAR _Line = IF ( _Sel, "#4880FA", "#E3E8F2" )
+			VAR _Thick = IF ( _Sel, "2", "1" )
+			VAR _Ring = IF ( _Sel, "#4880FA", "#C9D1DE" )
+			VAR _Title = "Revenue, EUR million"
+			VAR _Value = FORMAT ( _V, "#,0.0;−#,0.0;0.0" )
+			VAR _Plan = FORMAT ( _L, "#,0.0;−#,0.0;0.0" )
+			VAR _Change = FORMAT ( DIVIDE ( _V - _L, ABS ( _L ) ), "▲ 0.0%;▼ 0.0%;0.0%" )
+			VAR _Colour = IF ( _V >= _L, "#1E9E6A", "#E5484D" )
+			VAR _R = DIVIDE ( _V, _L )
+			VAR _W = FORMAT ( 230 * MAX ( MIN ( _R / 1.2, 1 ), 0.02 ), "0" )
+			VAR _Px = FORMAT ( 16 + 230 / 1.2, "0" )
+			VAR _Share = FORMAT ( _R, "0%" ) & " of plan"
+			VAR _Svg =
+			    "<svg xmlns='http://www.w3.org/2000/svg' width='262' height='124' viewBox='0 0 262 124'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='0'><stop offset='0' stop-color='#4880FA' stop-opacity='0.25'/><stop offset='1' stop-color='#4880FA'/></linearGradient><linearGradient id='b' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#4880FA' stop-opacity='0.13'/><stop offset='1' stop-color='#FFFFFF' stop-opacity='0'/></linearGradient></defs><rect x='1' y='1' width='260' height='122' rx='12' fill='#FFFFFF' stroke='"
+			        & _Line
+			        & "' stroke-width='"
+			        & _Thick
+			        & "'/><rect x='1' y='1' width='260' height='122' rx='12' fill='url(#b)' opacity='"
+			        & _On
+			        & "'/><circle cx='242' cy='20' r='6' fill='#FFFFFF' stroke='"
+			        & _Ring
+			        & "' stroke-width='2'/><circle cx='242' cy='20' r='3' fill='#4880FA' opacity='"
+			        & _On
+			        & "'/><text x='16' y='26' font-family='Segoe UI, sans-serif' font-size='13' fill='#6B7280'>"
+			        & _Title
+			        & "</text><text x='16' y='60' font-family='Segoe UI Semibold, Segoe UI, sans-serif' font-weight='600' font-size='27' fill='#323232'>"
+			        & _Value
+			        & "</text><text x='246' y='60' font-family='Segoe UI Semibold, Segoe UI, sans-serif' font-weight='600' font-size='14' fill='"
+			        & _Colour
+			        & "' text-anchor='end'>"
+			        & _Change
+			        & "</text><rect x='16' y='74' width='230' height='9' rx='4.5' fill='#E8ECF4'/><rect x='16' y='74' width='"
+			        & _W
+			        & "' height='9' rx='4.5' fill='url(#g)'/><rect x='"
+			        & _Px
+			        & "' y='69' width='3' height='19' rx='1.5' fill='#323232'/><text x='16' y='108' font-family='Segoe UI, sans-serif' font-size='12' fill='#6B7280'>Plan "
+			        & _Plan
+			        & "</text><text x='246' y='108' font-family='Segoe UI, sans-serif' font-size='12' fill='#6B7280' text-anchor='end'>"
+			        & _Share
+			        & "</text></svg>"
+			RETURN
+			    "data:image/svg+xml;utf8," & SUBSTITUTE ( SUBSTITUTE ( _Svg, "%", "%25" ), "#", "%23" )
+		displayFolder: 3 Selected figure
+		lineageTag: 54fe26a2-efd1-5f82-a156-8adcf1b3594a
+		dataCategory: ImageUrl
+
+	measure 'Card Gross profit' =
+			VAR _V = [Gross Profit m]
+			VAR _L = [Gross Profit m Plan]
+			VAR _Sel = SELECTEDVALUE ( Metric[Metric], "Gross profit" ) = "Gross profit"
+			VAR _On = IF ( _Sel, "1", "0" )
+			VAR _Line = IF ( _Sel, "#7C5CFA", "#E3E8F2" )
+			VAR _Thick = IF ( _Sel, "2", "1" )
+			VAR _Ring = IF ( _Sel, "#7C5CFA", "#C9D1DE" )
+			VAR _Title = "Gross profit, EUR million"
+			VAR _Value = FORMAT ( _V, "#,0.0;−#,0.0;0.0" )
+			VAR _Plan = FORMAT ( _L, "#,0.0;−#,0.0;0.0" )
+			VAR _Change = FORMAT ( DIVIDE ( _V - _L, ABS ( _L ) ), "▲ 0.0%;▼ 0.0%;0.0%" )
+			VAR _Colour = IF ( _V >= _L, "#1E9E6A", "#E5484D" )
+			VAR _R = DIVIDE ( _V, _L )
+			VAR _W = FORMAT ( 230 * MAX ( MIN ( _R / 1.2, 1 ), 0.02 ), "0" )
+			VAR _Px = FORMAT ( 16 + 230 / 1.2, "0" )
+			VAR _Share = FORMAT ( _R, "0%" ) & " of plan"
+			VAR _Svg =
+			    "<svg xmlns='http://www.w3.org/2000/svg' width='262' height='124' viewBox='0 0 262 124'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='0'><stop offset='0' stop-color='#7C5CFA' stop-opacity='0.25'/><stop offset='1' stop-color='#7C5CFA'/></linearGradient><linearGradient id='b' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#7C5CFA' stop-opacity='0.13'/><stop offset='1' stop-color='#FFFFFF' stop-opacity='0'/></linearGradient></defs><rect x='1' y='1' width='260' height='122' rx='12' fill='#FFFFFF' stroke='"
+			        & _Line
+			        & "' stroke-width='"
+			        & _Thick
+			        & "'/><rect x='1' y='1' width='260' height='122' rx='12' fill='url(#b)' opacity='"
+			        & _On
+			        & "'/><circle cx='242' cy='20' r='6' fill='#FFFFFF' stroke='"
+			        & _Ring
+			        & "' stroke-width='2'/><circle cx='242' cy='20' r='3' fill='#7C5CFA' opacity='"
+			        & _On
+			        & "'/><text x='16' y='26' font-family='Segoe UI, sans-serif' font-size='13' fill='#6B7280'>"
+			        & _Title
+			        & "</text><text x='16' y='60' font-family='Segoe UI Semibold, Segoe UI, sans-serif' font-weight='600' font-size='27' fill='#323232'>"
+			        & _Value
+			        & "</text><text x='246' y='60' font-family='Segoe UI Semibold, Segoe UI, sans-serif' font-weight='600' font-size='14' fill='"
+			        & _Colour
+			        & "' text-anchor='end'>"
+			        & _Change
+			        & "</text><rect x='16' y='74' width='230' height='9' rx='4.5' fill='#E8ECF4'/><rect x='16' y='74' width='"
+			        & _W
+			        & "' height='9' rx='4.5' fill='url(#g)'/><rect x='"
+			        & _Px
+			        & "' y='69' width='3' height='19' rx='1.5' fill='#323232'/><text x='16' y='108' font-family='Segoe UI, sans-serif' font-size='12' fill='#6B7280'>Plan "
+			        & _Plan
+			        & "</text><text x='246' y='108' font-family='Segoe UI, sans-serif' font-size='12' fill='#6B7280' text-anchor='end'>"
+			        & _Share
+			        & "</text></svg>"
+			RETURN
+			    "data:image/svg+xml;utf8," & SUBSTITUTE ( SUBSTITUTE ( _Svg, "%", "%25" ), "#", "%23" )
+		displayFolder: 3 Selected figure
+		lineageTag: 60ccbdc8-5215-5cd3-ae31-98f777f266b5
+		dataCategory: ImageUrl
+
+	measure 'Card Gross margin' =
+			VAR _V = [Gross Margin %]
+			VAR _L = [Gross Margin % Plan]
+			VAR _Sel = SELECTEDVALUE ( Metric[Metric], "Gross profit" ) = "Gross margin"
+			VAR _On = IF ( _Sel, "1", "0" )
+			VAR _Line = IF ( _Sel, "#38A3F5", "#E3E8F2" )
+			VAR _Thick = IF ( _Sel, "2", "1" )
+			VAR _Ring = IF ( _Sel, "#38A3F5", "#C9D1DE" )
+			VAR _Title = "Gross margin"
+			VAR _Value = FORMAT ( _V, "0.0%" )
+			VAR _Plan = FORMAT ( _L, "0.0%" )
+			VAR _Change = FORMAT ( 100 * ( _V - _L ), "▲ 0.0;▼ 0.0;0.0" ) & " pts"
+			VAR _Colour = IF ( _V >= _L, "#1E9E6A", "#E5484D" )
+			VAR _R = DIVIDE ( _V, _L )
+			VAR _W = FORMAT ( 230 * MAX ( MIN ( _R / 1.2, 1 ), 0.02 ), "0" )
+			VAR _Px = FORMAT ( 16 + 230 / 1.2, "0" )
+			VAR _Share = FORMAT ( _R, "0%" ) & " of plan"
+			VAR _Svg =
+			    "<svg xmlns='http://www.w3.org/2000/svg' width='262' height='124' viewBox='0 0 262 124'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='0'><stop offset='0' stop-color='#38A3F5' stop-opacity='0.25'/><stop offset='1' stop-color='#38A3F5'/></linearGradient><linearGradient id='b' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#38A3F5' stop-opacity='0.13'/><stop offset='1' stop-color='#FFFFFF' stop-opacity='0'/></linearGradient></defs><rect x='1' y='1' width='260' height='122' rx='12' fill='#FFFFFF' stroke='"
+			        & _Line
+			        & "' stroke-width='"
+			        & _Thick
+			        & "'/><rect x='1' y='1' width='260' height='122' rx='12' fill='url(#b)' opacity='"
+			        & _On
+			        & "'/><circle cx='242' cy='20' r='6' fill='#FFFFFF' stroke='"
+			        & _Ring
+			        & "' stroke-width='2'/><circle cx='242' cy='20' r='3' fill='#38A3F5' opacity='"
+			        & _On
+			        & "'/><text x='16' y='26' font-family='Segoe UI, sans-serif' font-size='13' fill='#6B7280'>"
+			        & _Title
+			        & "</text><text x='16' y='60' font-family='Segoe UI Semibold, Segoe UI, sans-serif' font-weight='600' font-size='27' fill='#323232'>"
+			        & _Value
+			        & "</text><text x='246' y='60' font-family='Segoe UI Semibold, Segoe UI, sans-serif' font-weight='600' font-size='14' fill='"
+			        & _Colour
+			        & "' text-anchor='end'>"
+			        & _Change
+			        & "</text><rect x='16' y='74' width='230' height='9' rx='4.5' fill='#E8ECF4'/><rect x='16' y='74' width='"
+			        & _W
+			        & "' height='9' rx='4.5' fill='url(#g)'/><rect x='"
+			        & _Px
+			        & "' y='69' width='3' height='19' rx='1.5' fill='#323232'/><text x='16' y='108' font-family='Segoe UI, sans-serif' font-size='12' fill='#6B7280'>Plan "
+			        & _Plan
+			        & "</text><text x='246' y='108' font-family='Segoe UI, sans-serif' font-size='12' fill='#6B7280' text-anchor='end'>"
+			        & _Share
+			        & "</text></svg>"
+			RETURN
+			    "data:image/svg+xml;utf8," & SUBSTITUTE ( SUBSTITUTE ( _Svg, "%", "%25" ), "#", "%23" )
+		displayFolder: 3 Selected figure
+		lineageTag: 1be40538-8647-5269-bfaa-aa43ffb4ca1c
+		dataCategory: ImageUrl
+
+	measure 'Card Running costs' =
+			VAR _V = [Running Costs m]
+			VAR _L = [Running Costs m Plan]
+			VAR _Sel = SELECTEDVALUE ( Metric[Metric], "Gross profit" ) = "Running costs"
+			VAR _On = IF ( _Sel, "1", "0" )
+			VAR _Line = IF ( _Sel, "#F2A33A", "#E3E8F2" )
+			VAR _Thick = IF ( _Sel, "2", "1" )
+			VAR _Ring = IF ( _Sel, "#F2A33A", "#C9D1DE" )
+			VAR _Title = "Running costs, EUR million"
+			VAR _Value = FORMAT ( _V, "#,0.0;−#,0.0;0.0" )
+			VAR _Plan = FORMAT ( _L, "#,0.0;−#,0.0;0.0" )
+			VAR _Change = FORMAT ( DIVIDE ( _V - _L, ABS ( _L ) ), "▲ 0.0%;▼ 0.0%;0.0%" )
+			VAR _Colour = IF ( _V <= _L, "#1E9E6A", "#E5484D" )
+			VAR _R = DIVIDE ( _V, _L )
+			VAR _W = FORMAT ( 230 * MAX ( MIN ( _R / 1.2, 1 ), 0.02 ), "0" )
+			VAR _Px = FORMAT ( 16 + 230 / 1.2, "0" )
+			VAR _Share = FORMAT ( _R, "0%" ) & " of plan"
+			VAR _Svg =
+			    "<svg xmlns='http://www.w3.org/2000/svg' width='262' height='124' viewBox='0 0 262 124'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='0'><stop offset='0' stop-color='#F2A33A' stop-opacity='0.25'/><stop offset='1' stop-color='#F2A33A'/></linearGradient><linearGradient id='b' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#F2A33A' stop-opacity='0.13'/><stop offset='1' stop-color='#FFFFFF' stop-opacity='0'/></linearGradient></defs><rect x='1' y='1' width='260' height='122' rx='12' fill='#FFFFFF' stroke='"
+			        & _Line
+			        & "' stroke-width='"
+			        & _Thick
+			        & "'/><rect x='1' y='1' width='260' height='122' rx='12' fill='url(#b)' opacity='"
+			        & _On
+			        & "'/><circle cx='242' cy='20' r='6' fill='#FFFFFF' stroke='"
+			        & _Ring
+			        & "' stroke-width='2'/><circle cx='242' cy='20' r='3' fill='#F2A33A' opacity='"
+			        & _On
+			        & "'/><text x='16' y='26' font-family='Segoe UI, sans-serif' font-size='13' fill='#6B7280'>"
+			        & _Title
+			        & "</text><text x='16' y='60' font-family='Segoe UI Semibold, Segoe UI, sans-serif' font-weight='600' font-size='27' fill='#323232'>"
+			        & _Value
+			        & "</text><text x='246' y='60' font-family='Segoe UI Semibold, Segoe UI, sans-serif' font-weight='600' font-size='14' fill='"
+			        & _Colour
+			        & "' text-anchor='end'>"
+			        & _Change
+			        & "</text><rect x='16' y='74' width='230' height='9' rx='4.5' fill='#E8ECF4'/><rect x='16' y='74' width='"
+			        & _W
+			        & "' height='9' rx='4.5' fill='url(#g)'/><rect x='"
+			        & _Px
+			        & "' y='69' width='3' height='19' rx='1.5' fill='#323232'/><text x='16' y='108' font-family='Segoe UI, sans-serif' font-size='12' fill='#6B7280'>Plan "
+			        & _Plan
+			        & "</text><text x='246' y='108' font-family='Segoe UI, sans-serif' font-size='12' fill='#6B7280' text-anchor='end'>"
+			        & _Share
+			        & "</text></svg>"
+			RETURN
+			    "data:image/svg+xml;utf8," & SUBSTITUTE ( SUBSTITUTE ( _Svg, "%", "%25" ), "#", "%23" )
+		displayFolder: 3 Selected figure
+		lineageTag: 4b5598c3-a4b7-5e9e-833a-eea60cf7fff0
+		dataCategory: ImageUrl
+
+	measure 'Card Operating profit' =
+			VAR _V = [Operating Profit m]
+			VAR _L = [Operating Profit m Plan]
+			VAR _Sel = SELECTEDVALUE ( Metric[Metric], "Gross profit" ) = "Operating profit"
+			VAR _On = IF ( _Sel, "1", "0" )
+			VAR _Line = IF ( _Sel, "#14B8A6", "#E3E8F2" )
+			VAR _Thick = IF ( _Sel, "2", "1" )
+			VAR _Ring = IF ( _Sel, "#14B8A6", "#C9D1DE" )
+			VAR _Title = "Operating profit, EUR million"
+			VAR _Value = FORMAT ( _V, "#,0.0;−#,0.0;0.0" )
+			VAR _Plan = FORMAT ( _L, "#,0.0;−#,0.0;0.0" )
+			VAR _Change = FORMAT ( DIVIDE ( _V - _L, ABS ( _L ) ), "▲ 0.0%;▼ 0.0%;0.0%" )
+			VAR _Colour = IF ( _V >= _L, "#1E9E6A", "#E5484D" )
+			VAR _R = DIVIDE ( _V, _L )
+			VAR _W = FORMAT ( 230 * MAX ( MIN ( _R / 1.2, 1 ), 0.02 ), "0" )
+			VAR _Px = FORMAT ( 16 + 230 / 1.2, "0" )
+			VAR _Share = FORMAT ( _R, "0%" ) & " of plan"
+			VAR _Svg =
+			    "<svg xmlns='http://www.w3.org/2000/svg' width='262' height='124' viewBox='0 0 262 124'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='0'><stop offset='0' stop-color='#14B8A6' stop-opacity='0.25'/><stop offset='1' stop-color='#14B8A6'/></linearGradient><linearGradient id='b' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#14B8A6' stop-opacity='0.13'/><stop offset='1' stop-color='#FFFFFF' stop-opacity='0'/></linearGradient></defs><rect x='1' y='1' width='260' height='122' rx='12' fill='#FFFFFF' stroke='"
+			        & _Line
+			        & "' stroke-width='"
+			        & _Thick
+			        & "'/><rect x='1' y='1' width='260' height='122' rx='12' fill='url(#b)' opacity='"
+			        & _On
+			        & "'/><circle cx='242' cy='20' r='6' fill='#FFFFFF' stroke='"
+			        & _Ring
+			        & "' stroke-width='2'/><circle cx='242' cy='20' r='3' fill='#14B8A6' opacity='"
+			        & _On
+			        & "'/><text x='16' y='26' font-family='Segoe UI, sans-serif' font-size='13' fill='#6B7280'>"
+			        & _Title
+			        & "</text><text x='16' y='60' font-family='Segoe UI Semibold, Segoe UI, sans-serif' font-weight='600' font-size='27' fill='#323232'>"
+			        & _Value
+			        & "</text><text x='246' y='60' font-family='Segoe UI Semibold, Segoe UI, sans-serif' font-weight='600' font-size='14' fill='"
+			        & _Colour
+			        & "' text-anchor='end'>"
+			        & _Change
+			        & "</text><rect x='16' y='74' width='230' height='9' rx='4.5' fill='#E8ECF4'/><rect x='16' y='74' width='"
+			        & _W
+			        & "' height='9' rx='4.5' fill='url(#g)'/><rect x='"
+			        & _Px
+			        & "' y='69' width='3' height='19' rx='1.5' fill='#323232'/><text x='16' y='108' font-family='Segoe UI, sans-serif' font-size='12' fill='#6B7280'>Plan "
+			        & _Plan
+			        & "</text><text x='246' y='108' font-family='Segoe UI, sans-serif' font-size='12' fill='#6B7280' text-anchor='end'>"
+			        & _Share
+			        & "</text></svg>"
+			RETURN
+			    "data:image/svg+xml;utf8," & SUBSTITUTE ( SUBSTITUTE ( _Svg, "%", "%25" ), "#", "%23" )
+		displayFolder: 3 Selected figure
+		lineageTag: 6ba138c9-9c34-5538-9f33-80e127ca8d4d
+		dataCategory: ImageUrl
+
+	measure 'Cost Gap k' = 1000 * [Running Costs m Gap]
+		formatString: +#,0;−#,0;0
+		displayFolder: 4 Causes
+		lineageTag: 23e1f7a4-64fb-5688-ad1f-310156fd97fc
+
+	measure 'Postponable k' = CALCULATE ( 1000 * [Running Costs m], Costs[Kind] = "Can be postponed" )
+		formatString: #,0
+		displayFolder: 4 Causes
+		lineageTag: d2f2978b-b23b-5b10-98f2-34ed59dc7d32
+
+	measure 'Postponable Plan k' = CALCULATE ( 1000 * [Running Costs m Plan], Costs[Kind] = "Can be postponed" )
+		formatString: #,0
+		displayFolder: 4 Causes
+		lineageTag: dd34a0c7-afc6-54a3-8e77-9300de2cf773
+
+	measure 'December %' = CALCULATE ( DIVIDE ( [Running Costs m], [Running Costs m Plan] ), Costs[Kind] = "Can be postponed", 'Date'[Month No] = 12 )
+		formatString: 0%
+		displayFolder: 4 Causes
+		lineageTag: 2dfb6481-fc75-56c9-b1e0-88884705c37d
+
+	measure 'Below Plan k' = IF ( [Postponable k] <= [Postponable Plan k], [Postponable k] )
+		formatString: #,0
+		displayFolder: 4 Causes
+		lineageTag: 6b99a24e-8c30-5f1f-973a-32a32eb9df42
+
+	measure 'Above Plan k' = IF ( [Postponable k] > [Postponable Plan k], [Postponable k] )
+		formatString: #,0
+		displayFolder: 4 Causes
+		lineageTag: c574b14d-478a-552d-a188-58f8f70a2e87
+
+	measure 'By Group Volume and mix k' =
+			IF (
+			    SELECTEDVALUE ( Split[Split], "Country" ) = "Country",
+			    CALCULATE ( [Quantity k], TREATAS ( VALUES ( Slice[Item] ), Country[Country] ) ),
+			    CALCULATE ( [Quantity k], TREATAS ( VALUES ( Slice[Item] ), Family[Family] ) )
+			)
+		formatString: +#,0;−#,0;0
+		displayFolder: 4 Causes
+		lineageTag: a60a70b8-095b-544f-a637-3d5976c8185e
+
+	measure 'By Group Prices k' =
+			IF (
+			    SELECTEDVALUE ( Split[Split], "Country" ) = "Country",
+			    CALCULATE ( [Price k], TREATAS ( VALUES ( Slice[Item] ), Country[Country] ) ),
+			    CALCULATE ( [Price k], TREATAS ( VALUES ( Slice[Item] ), Family[Family] ) )
+			)
+		formatString: +#,0;−#,0;0
+		displayFolder: 4 Causes
+		lineageTag: 72ff1666-5910-59c7-b4eb-02c417922695
+
+	measure 'By Group Currencies k' =
+			IF (
+			    SELECTEDVALUE ( Split[Split], "Country" ) = "Country",
+			    CALCULATE ( [Currency k], TREATAS ( VALUES ( Slice[Item] ), Country[Country] ) ),
+			    CALCULATE ( [Currency k], TREATAS ( VALUES ( Slice[Item] ), Family[Family] ) )
+			)
+		formatString: +#,0;−#,0;0
+		displayFolder: 4 Causes
+		lineageTag: 1ca7f6d9-06c9-5d43-9e8c-d99881c08a40
+
+	measure 'By Group Unit costs k' =
+			IF (
+			    SELECTEDVALUE ( Split[Split], "Country" ) = "Country",
+			    CALCULATE ( [Unit Cost k], TREATAS ( VALUES ( Slice[Item] ), Country[Country] ) ),
+			    CALCULATE ( [Unit Cost k], TREATAS ( VALUES ( Slice[Item] ), Family[Family] ) )
+			)
+		formatString: +#,0;−#,0;0
+		displayFolder: 4 Causes
+		lineageTag: 26d6a3f9-591c-570c-ab9e-88a7b61a5418
+
+	measure 'By Group Difference k' =
+			IF (
+			    SELECTEDVALUE ( Split[Split], "Country" ) = "Country",
+			    CALCULATE ( [Gross Profit Gap k], TREATAS ( VALUES ( Slice[Item] ), Country[Country] ) ),
+			    CALCULATE ( [Gross Profit Gap k], TREATAS ( VALUES ( Slice[Item] ), Family[Family] ) )
+			)
+		formatString: +#,0;−#,0;0
+		displayFolder: 4 Causes
+		lineageTag: cc0115d1-a56c-51c7-9785-c27e0cbdd97b
+
+	measure 'Forecast Error %' = DIVIDE ( SUMX ( Forecast, ABS ( Forecast[Forecast] - Forecast[Sold] ) ), SUM ( Forecast[Sold] ) )
+		formatString: 0.0%
+		displayFolder: 5 Forecasts
+		lineageTag: c3ea9aa5-e85a-52d0-8d0c-fd56b3d165ed
+
+	measure 'Forecast Bias %' = DIVIDE ( SUM ( Forecast[Forecast] ), SUM ( Forecast[Sold] ) ) - 1
+		formatString: +0.0%;−0.0%;0.0%
+		displayFolder: 5 Forecasts
+		lineageTag: c5502576-9c88-56b4-a818-801932432af0
+
+	measure 'Bias Year Before %' =
+			VAR _Y = MAX ( 'Date'[Year] )
+			VAR _S = CALCULATE ( SUM ( Forecast[Sold] ), REMOVEFILTERS ( 'Date' ), 'Date'[Year] = _Y - 1 )
+			RETURN
+			    IF ( _S > 0, DIVIDE ( CALCULATE ( SUM ( Forecast[Forecast] ), REMOVEFILTERS ( 'Date' ), 'Date'[Year] = _Y - 1 ), _S ) - 1 )
+		formatString: +0.0%;−0.0%;0.0%
+		displayFolder: 5 Forecasts
+		lineageTag: 00f25d0b-b137-54cd-b73d-45923169dd57
+
+	measure 'Corrected Error %' =
+			IF (
+			    NOT ISBLANK ( [Bias Year Before %] ),
+			    DIVIDE (
+			        SUMX (
+			            VALUES ( Country[Country] ),
+			            VAR _H = 1 + CALCULATE ( [Bias Year Before %], ALL ( Family ) )
+			            RETURN
+			                CALCULATE ( SUMX ( Forecast, ABS ( Forecast[Forecast] / _H - Forecast[Sold] ) ) )
+			        ),
+			        SUM ( Forecast[Sold] )
+			    )
+			)
+		formatString: 0.0%
+		displayFolder: 5 Forecasts
+		lineageTag: 27fef470-a23a-5fe9-aec1-78b4d1dae93a
+
+	measure 'Bias Colour' = SWITCH ( TRUE (), [Forecast Bias %] > 0.04, "#E5484D", [Forecast Bias %] < -0.04, "#C77700", "#323232" )
+		displayFolder: 5 Forecasts
+		lineageTag: 36c2b8e9-27b0-52ad-b029-916bd09cffc7
+
+	measure Habit =
+			VAR _B = [Forecast Bias %]
+			VAR _A = [Bias Year Before %]
+			VAR _C = SWITCH ( TRUE (), _B > 0.04, "#EF5D78", _B < -0.04, "#F2A33A", "#14B8A6" )
+			VAR _Xn = 150 + 900 * MAX ( MIN ( _B, 0.19 ), -0.16 )
+			VAR _X = FORMAT ( _Xn, "0" )
+			VAR _Rx = FORMAT ( MIN ( _Xn, 150 ), "0" )
+			VAR _Rw = FORMAT ( ABS ( _Xn - 150 ), "0" )
+			VAR _Before = IF ( NOT ISBLANK ( _A ), "<circle cx='" & FORMAT ( 150 + 900 * _A, "0" ) & "' cy='13' r='5' fill='#FFFFFF' stroke='#6B7280' stroke-width='2'/>", "" )
+			VAR _Svg =
+			    "<svg xmlns='http://www.w3.org/2000/svg' width='330' height='26' viewBox='0 0 330 26'><line x1='150' y1='0' x2='150' y2='26' stroke='#B8C1D1' stroke-width='1.5'/>"
+			        & _Before
+			        & "<rect x='"
+			        & _Rx
+			        & "' y='7' width='"
+			        & _Rw
+			        & "' height='12' rx='6' fill='"
+			        & _C
+			        & "' fill-opacity='0.28'/><circle cx='"
+			        & _X
+			        & "' cy='13' r='7' fill='"
+			        & _C
+			        & "'/></svg>"
+			RETURN
+			    "data:image/svg+xml;utf8," & SUBSTITUTE ( SUBSTITUTE ( _Svg, "%", "%25" ), "#", "%23" )
+		displayFolder: 5 Forecasts
+		lineageTag: 24eb78e1-b017-56c8-a363-effe256cbba3
+		dataCategory: ImageUrl
+
+	measure 'Stock m' =
+			VAR _D = MAX ( 'Date'[Date] )
+			RETURN
+			    CALCULATE ( SUM ( Stock[Stock Value] ), 'Date'[Date] = _D ) / 1000000
+		formatString: #,0.0
+		displayFolder: 6 Stock
+		lineageTag: c80cec9e-340f-5b55-bafa-6fb5f507d1a5
+
+	measure 'Stock k' = 1000 * [Stock m]
+		formatString: #,0
+		displayFolder: 6 Stock
+		lineageTag: 3e279f2d-b1c4-594f-8ac0-16a9472b1ce7
+
+	measure 'Sold per Month m' = DIVIDE ( SUM ( Stock[Delivered Value] ), COUNTROWS ( VALUES ( 'Date'[Month No] ) ) ) / 1000000
+		formatString: #,0.00
+		displayFolder: 6 Stock
+		lineageTag: 3c4366b1-5d10-52c3-8a80-673a1f8bb8f6
+
+	measure 'Sold per Month k' = 1000 * [Sold per Month m]
+		formatString: #,0
+		displayFolder: 6 Stock
+		lineageTag: e7c798d8-6a12-5230-8d57-9c7e0583882c
+
+	measure 'Months in Stock' = DIVIDE ( [Stock m], [Sold per Month m] )
+		formatString: 0.0
+		displayFolder: 6 Stock
+		lineageTag: 3a79b078-a06c-54d0-af3c-ba60096dabaf
+
+	measure 'Delivered %' = DIVIDE ( SUM ( Stock[Units Delivered] ), SUM ( Stock[Units Ordered] ) )
+		formatString: 0.0%
+		displayFolder: 6 Stock
+		lineageTag: 079bdeca-5e83-5610-8076-dd618a8d614a
+
+	measure 'Limit Months' = SELECTEDVALUE ( Limit[Order], 1 ) + 2
+		formatString: 0
+		displayFolder: 6 Stock
+		lineageTag: ea3bceba-8099-513d-a25e-01e44f659cb6
+
+	measure 'Above Limit k' = 1000 * SUMX ( VALUES ( 'Product'[Product] ), MAX ( [Stock m] - [Limit Months] * [Sold per Month m], 0 ) )
+		formatString: #,0
+		displayFolder: 6 Stock
+		lineageTag: 1ec60efc-cbf6-5757-afee-03da8de80cfe
+
+	measure 'Above Limit m' = [Above Limit k] / 1000
+		formatString: #,0.0
+		displayFolder: 6 Stock
+		lineageTag: 88ea9a13-4636-5519-a477-f20bf547547e
+
+	measure 'Products Above Limit' = COUNTROWS ( FILTER ( VALUES ( 'Product'[Product] ), [Months in Stock] > [Limit Months] ) ) + 0
+		formatString: 0
+		displayFolder: 6 Stock
+		lineageTag: 144ee30a-4771-5d61-9d1f-f3df75837a1b
+
+	measure 'Months Colour' = IF ( [Months in Stock] > [Limit Months], "#E5484D", "#323232" )
+		displayFolder: 6 Stock
+		lineageTag: 5a8a0a3f-c4e2-5286-b8c6-95cabe5d0699
+
+	measure 'Months Bar' =
+			VAR _N = [Months in Stock]
+			VAR _W = FORMAT ( MAX ( MIN ( _N, 10 ) * 22, 4 ), "0" )
+			VAR _X = FORMAT ( [Limit Months] * 22, "0" )
+			VAR _C = IF ( _N > [Limit Months], "#EF5D78", "#14B8A6" )
+			VAR _Svg =
+			    "<svg xmlns='http://www.w3.org/2000/svg' width='230' height='24' viewBox='0 0 230 24'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='0'><stop offset='0' stop-color='"
+			        & _C
+			        & "' stop-opacity='0.35'/><stop offset='1' stop-color='"
+			        & _C
+			        & "'/></linearGradient></defs><rect x='0' y='5' rx='7' width='220' height='14' fill='#F1F4FA'/><rect x='0' y='5' rx='7' width='"
+			        & _W
+			        & "' height='14' fill='url(#g)'/><rect x='"
+			        & _X
+			        & "' y='0' width='3' height='24' rx='1.5' fill='#323232'/></svg>"
+			RETURN
+			    "data:image/svg+xml;utf8," & SUBSTITUTE ( SUBSTITUTE ( _Svg, "%", "%25" ), "#", "%23" )
+		displayFolder: 6 Stock
+		lineageTag: e3a53b27-ea3b-58db-9edd-2ec4c29f548f
+		dataCategory: ImageUrl
+
+	measure 'Headline Overview' = "Revenue is " & FORMAT ( ABS ( [Revenue m Gap %] ), "0.0%" ) & IF ( [Revenue m Gap %] >= 0, " above", " below" ) & " plan, running costs are " & FORMAT ( ABS ( [Running Costs m Gap %] ), "0.0%" ) & IF ( [Running Costs m Gap %] >= 0, " above", " below" ) & " it. Operating profit ends " & FORMAT ( ABS ( [Operating Profit m Gap %] ), "0%" ) & IF ( [Operating Profit m Gap %] >= 0, " above", " below" ) & " plan: EUR " & FORMAT ( [Operating Profit m], "0.0;−0.0" ) & " instead of " & FORMAT ( [Operating Profit m Plan], "0.0;−0.0" ) & " million."
+		displayFolder: 7 Sentences
+		lineageTag: 462ec434-97a0-5af4-bc41-b70152e4bd67
+
+	measure 'Headline Causes' =
+			VAR _U = TOPN ( 1, VALUES ( Family[Family] ), [Revenue m Gap %], DESC )
+			VAR _D = TOPN ( 1, VALUES ( Family[Family] ), [Revenue m Gap %], ASC )
+			RETURN
+			    CONCATENATEX ( _U, Family[Family] ) & " (margin " & FORMAT ( MAXX ( _U, [Gross Margin % Plan] ), "0%" ) & ") sold " & FORMAT ( MAXX ( _U, [Revenue m Gap %] ), "+0.0%;−0.0%" ) & " against plan, "
+			        & CONCATENATEX ( _D, Family[Family] ) & " (margin " & FORMAT ( MAXX ( _D, [Gross Margin % Plan] ), "0%" ) & ") " & FORMAT ( MAXX ( _D, [Revenue m Gap %] ), "+0.0%;−0.0%" )
+			        & ". Postponable costs reached " & FORMAT ( [December %], "0%" ) & " of plan in December."
+		displayFolder: 7 Sentences
+		lineageTag: 8e5c2638-b27f-5119-8a0a-54bb890c3b1b
+
+	measure 'Headline Forecasts' =
+			"Forecasts miss sales by " & FORMAT ( [Forecast Error %], "0.0%" ) & IF ( NOT ISBLANK ( [Corrected Error %] ), ", corrected for the habit of each country only by " & FORMAT ( [Corrected Error %], "0.0%" ) ) & ". "
+			    & [Products Above Limit] & " products hold more than " & [Limit Months] & " months of stock: EUR " & FORMAT ( [Above Limit m], "0.0" ) & " million could be released."
+		displayFolder: 7 Sentences
+		lineageTag: 9b7d0549-9a1b-5f6a-9f6a-ef72cc27e5e5
+
+	column Value
+		dataType: string
+		isHidden
+		lineageTag: 7e2cdfa0-9287-5b35-92fe-c9343dbd3da4
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Value]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Key Measures' = calculated
+		mode: import
+		source = {""}
+
